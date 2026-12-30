@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+*.zip
+*.tar.gz
+.openai/*.credential*
+dist/
