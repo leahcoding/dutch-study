@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf6eb">
+  <title>来福的魔法口语学院</title>
+  <link rel="stylesheet" href="./app.css">
+  <script src="./duo.js" defer></script>
+  <script src="./speaking.js" defer></script>
+  <script src="./app.js" defer></script>
+  <script src="./adventure.js" defer></script>
+  <script src="./coach.js" defer></script>
+  <script src="./companion.js" defer></script>
+  <script src="./adventure-ui.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <p class="eyebrow">A LITTLE MAGIC, A LITTLE DUTCH</p>
+      <h1>来福的魔法口语学院<span aria-hidden="true"> ✧</span></h1>
+      <p class="intro">大太太的魔法冒险，从说出一句荷兰语开始。</p>
+    </header>
+    <nav class="mode-tabs" aria-label="练习类型" hidden>
+      <button id="mode-speaking" type="button" aria-current="page">口语练习</button>
+      <button id="mode-writing" type="button">写作词汇</button>
+    </nav>
+    <section id="speaking-study" class="study" aria-label="口语闪卡">
+      <section id="adventure-map" class="adventure" aria-labelledby="adventure-title">
+        <div class="adventure-topline"><span>LAIFU'S SCHOOL OF MAGIC</span><span class="fish-purse" aria-label="已收集的小鱼干">🐟 <strong id="fish-total">0</strong> 条小鱼干</span></div>
+        <div class="adventure-intro"><div><p class="adventure-kicker">猫头鹰送来了您的入学通知</p><h2 id="adventure-title">来福的魔法地图</h2><p>大太太，城堡亮灯啦。点一处，奴婢陪您去冒险。</p></div><img src="./images/companion/study-kitten-magic.png" alt="" width="92" height="92"></div>
+        <div id="map-stage" class="map-stage" role="group" aria-label="魔法世界地图，选择一个地点开始口语冒险">
+          <img class="town-map" src="./images/adventure/wizard-school-map.png" alt="一张有魔法学校、蒸汽火车、村庄与黑湖的魔法地图" width="1122" height="1402">
+          <div id="map-landmarks"></div>
+        </div>
+        <div class="map-caption"><span>✦ 点地点，展开魔法对话</span><span>开口施咒，就有小鱼干 🐟</span></div>
+        <p class="map-note">每处都藏着题库里的口语练习。每天同一道题领一条鱼干，慢慢攒也很好。</p>
+      </section>
+      <section class="cat-home" aria-labelledby="cat-title" hidden>
+        <div class="cat-scene">
+          <span class="cat-spark spark-one" aria-hidden="true">✦</span>
+          <img id="cat-mascot" class="cat-mascot" src="./images/companion/study-kitten-magic.png" alt="一只戴巫师帽和红金围巾、陪您学口语的小猫来福" width="220" height="220">
+          <span class="cat-spark spark-two" aria-hidden="true">✧</span>
+          <span class="cat-name">您的魔法搭子 · 来福</span>
+        </div>
+        <div class="cat-conversation">
+          <p id="cat-eyebrow" class="cat-eyebrow">17 号口语考试 · 10 次冲刺</p>
+          <h2 id="cat-title">大太太，录取通知书到啦。</h2>
+          <p id="cat-message" role="status" aria-live="polite">今天的第一道咒语，奴婢陪您一起念。</p>
+        </div>
+        <div id="cat-moods" class="cat-moods" aria-label="现在的状态">
+          <button id="mood-low" type="button">有点没力气</button>
+          <button id="mood-anxious" type="button">有点紧张</button>
+          <button id="mood-ready" type="button">可以，开练</button>
+        </div>
+        <button id="coach-start" class="cat-primary" type="button">陪我练 3 题 <span aria-hidden="true">→</span></button>
+        <p id="coach-plan" class="cat-plan">三题暖身，再一小轮一小轮往前走。</p>
+        <div class="cat-stats" aria-label="今天的练习记录">
+          <div><strong id="coach-today">0</strong><span>今天练过的题</span></div>
+          <div><strong id="coach-independent">0</strong><span>独立说出 · 自评</span></div>
+          <div><strong id="coach-covered">0 / 156</strong><span>已经练过一遍</span></div>
+        </div>
+        <p id="coach-storage" class="cat-storage">魔法版的进度保存在当前浏览器，与原网页分开记录。</p>
+      </section>
+      <section id="coach-break" class="cat-break" hidden aria-live="polite">
+        <p id="coach-break-title" class="break-title"></p>
+        <p id="coach-break-message"></p>
+        <div class="break-actions"><button id="coach-continue" class="cat-primary" type="button">再陪我练 3 题</button><button id="coach-rest" class="cat-secondary" type="button">歇一小会儿</button><button id="coach-map-break" class="cat-secondary" type="button" hidden>回到地图</button></div>
+      </section>
+      <div class="practice-tools" hidden><button id="coach-library" type="button">自己选题</button><button id="coach-mock" type="button">练一套 DUO · 16 题</button></div>
+      <section id="practice-panel" hidden aria-label="正在练习的题目">
+      <div class="practice-heading"><img class="mini-cat" src="./images/companion/study-kitten-magic.png" alt="" width="48" height="48"><p id="coach-round-label" class="round-label" hidden></p><button id="coach-map-back" class="text-button" type="button" hidden>回地图</button><button id="coach-pause" class="text-button" type="button" hidden>先歇会儿</button></div>
+      <div id="scene-welcome" class="scene-welcome" hidden><span id="scene-icon" class="scene-icon" aria-hidden="true"></span><div><span id="scene-name" class="scene-name"></span><p id="scene-greeting"></p></div></div>
+      <p id="fish-feedback" class="fish-feedback" role="status" hidden></p>
+      <p id="coach-local-message" class="coach-local-message" role="status" hidden></p>
+      <details id="library-options" hidden><summary>题库和主题</summary>
+
+      <p class="footnote">DUO 2024 官方练习：48 题 · Ad Appel 2025 视频练习：108 题。共 156 题，按题库和主题选择。</p>
+      <div class="picker"><label for="speaking-deck">练习题库</label><select id="speaking-deck"></select></div>
+      <div class="picker"><label for="speaking-topic">口语主题</label><select id="speaking-topic"></select></div>
+      </details>
+      <div class="progress-row"><span id="speaking-progress-label">题目进度</span><span id="speaking-count" aria-live="polite"></span></div>
+      <progress id="speaking-progress" value="1" max="12" aria-labelledby="speaking-progress-label"></progress>
+      <article class="speaking-card">
+        <span id="speaking-badge" class="category-badge"></span>
+        <p class="source-note"><a id="speaking-source" target="_blank" rel="noopener noreferrer" hidden></a></p>
+        <div class="audio-first">
+          <div class="laifu-dialogue">
+            <img src="./images/companion/study-kitten-magic.png" alt="小猫来福" width="112" height="112">
+            <div class="laifu-bubble"><span>来福问您</span><p id="laifu-question" lang="nl"></p></div>
+          </div>
+          <p>听听来福的问题，试着说一句就好</p>
+          <button id="speak-question" class="audio-button" type="button">🔊 听来福提问</button>
+        </div>
+        <div id="speaking-image-panel" class="speaking-image-panel" hidden>
+          <img id="speaking-image" class="speaking-image" alt="">
+          <div id="speaking-images" class="speaking-images"></div>
+          <p id="speaking-image-note" class="speaking-image-note">练习示意图 · 非考试原图</p>
+        </div>
+        <details id="speaking-video-panel" class="card-video" hidden>
+          <summary>查看这道题的原视频 / 图片</summary>
+          <iframe id="speaking-video" title="Ad Appel 本题原视频" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          <video id="speaking-source-video" controls playsinline preload="none" hidden aria-label="DUO 官方本题原视频"></video>
+        </details>
+        <div id="speaking-text-panel" hidden>
+          <p class="face-label">荷兰语问题</p>
+          <p id="speaking-question" class="speaking-dutch" lang="nl"></p>
+          <p id="speaking-question-zh" class="speaking-chinese"></p>
+          <div id="speaking-answer-panel" class="answer-panel" hidden>
+            <p class="face-label">简短答案</p>
+            <p id="speaking-answer" class="speaking-dutch" lang="nl"></p>
+            <p id="speaking-answer-zh" class="speaking-chinese"></p>
+            <button id="speak-answer" class="audio-button" type="button">🔊 听答案</button>
+          </div>
+        </div>
+      </article>
+      <section id="coach-guidance" class="coach-guidance" hidden>
+        <p id="coach-step" class="coach-step">① 先听问题，再试着回答。</p>
+        <div class="coach-support"><button id="coach-said" type="button">我试着说了</button><button id="coach-hint" type="button">扶我一把</button></div>
+        <p id="coach-hint-text" class="coach-hint" hidden lang="nl"></p>
+        <div id="coach-rating" class="coach-rating" hidden>
+          <p id="coach-rating-label">刚才说得怎么样？按真实感觉选就好。</p>
+          <button id="rate-good" class="rating-good" type="button">能独立说出来</button>
+          <div class="rating-pair"><button id="rate-help" type="button">提示后能说</button><button id="rate-again" type="button">还要再练</button></div>
+          <button id="coach-retry" class="text-button" type="button" hidden>遮住提示，我再试一次</button>
+        </div>
+      </section>
+      <button id="reveal-answer" class="reveal-button" type="button" aria-expanded="false">点一下看问题和答案</button>
+      <div class="navigation"><button id="speaking-previous" class="nav-button" type="button">← 上一题</button><button id="speaking-next" class="nav-button next" type="button">下一题 →</button></div>
+      <p id="speech-status" class="footnote" role="status">点击喇叭听荷兰语；不需要录音。</p>
+      <details class="source-details" hidden>
+        <summary>打开 DUO 和 Ad Appel 练习</summary>
+        <p class="source-note">当前练习：DUO 2024 官方题和 Ad Appel 2025 视频题。Ad Appel 题干为简化整理版，答案可换成您的情况。卡片内可展开本题原视频查看图片。</p>
+        <h2>DUO 2024 官方 A2 口语练习（48 张卡片）</h2>
+        <p class="source-note">3 套 × 16 题已加入题库，附官方原图、原视频和简短示范答案。题目与图片：© Ministerie van Sociale Zaken en Werkgelegenheid，2024，教育用途。以下为官网入口。</p>
+        <div id="duo-speaking-links" class="source-links"></div>
+        <h2>Ad Appel 2025 视频练习（108 张卡片）</h2>
+        <div id="speaking-video-links" class="source-links"></div>
+      </details>
+      </section>
+      <details class="companion-about" hidden>
+        <summary>来福怎样陪您练？</summary>
+        <p>先用三题暖身，再把每天建议的新题量分成小轮；优先照顾到期的薄弱题。回答后按自己的表现选择，隔天再独立说出，才计入“隔天说出”的记录。看过答案不等于已经掌握。</p>
+        <p id="coach-progress-note"></p>
+        <p>不录音、不自动评分。来福按您的自评挑题和回应；需要判断发音或答案是否准确，可以把原话带回对话一起看。</p>
+        <p>每天建议先接触 20 道新题，再复习最多 10 道到期题。先用约八次学习过完题库，后续重点复习和整套练习；每天的量可以分早晚完成。</p>
+        <p>练法参考：<a href="https://pubmed.ncbi.nlm.nih.gov/16507066/" target="_blank" rel="noopener noreferrer">主动回忆研究</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/16719566/" target="_blank" rel="noopener noreferrer">间隔练习研究</a>。具体的三题暖身和复习间隔是本页的练习安排。</p>
+      </details>
+      <p id="coach-reminders" class="reminder-note" hidden>早上 8 点，晚上 7 点 · 小猫在对话里叫您来练</p>
+    </section>
+    <section id="writing-study" class="study" aria-label="词汇闪卡" hidden>
+      <div class="picker"><label for="category">词汇分类</label><select id="category"></select></div>
+      <div class="progress-row"><span id="progress-label">学习进度</span><span id="count" aria-live="polite"></span></div>
+      <progress id="progress" value="1" max="1" aria-labelledby="progress-label"></progress>
+      <button id="card" class="card" type="button" aria-label="显示中文释义" aria-pressed="false">
+        <span class="card-top"><span id="card-category" class="category-badge"></span><span class="flip-mark" aria-hidden="true">↗</span></span>
+        <span class="card-center">
+          <span id="face-label" class="face-label"></span>
+          <span id="card-term" class="card-term" aria-live="polite"></span>
+          <span id="card-note" class="card-note" hidden></span>
+          <span id="card-example" class="card-example" lang="nl" hidden></span>
+        </span>
+        <span id="card-hint" class="card-hint"></span>
+      </button>
+      <div class="navigation"><button id="previous" class="nav-button" type="button">← 上一张</button><button id="next" class="nav-button next" type="button">下一张 →</button></div>
+      <p class="footnote">点卡片翻面 · 左右方向键切换</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,5 +1,10 @@
 # Changes
 
+## 2026-12-30
+
+- Add 来福魔法口语学院 under `speaking/`, including the full webpage, 252 question cards, local audio, images, videos and automated tests.
+- Add a `/speaking/` entry point and local setup instructions.
+
 ## 0.1.1
 
 - Use neutral KNM naming and remove the decorative mascot.

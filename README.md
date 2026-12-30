@@ -11,6 +11,12 @@ A separate English/Turkish edition of the personal KNM study website. Dutch ques
 
 The Chinese edition is a separate project and is not modified by this copy.
 
+## Dutch speaking practice · 荷兰语口语
+
+The [来福魔法口语学院](speaking/README.md) is included in `speaking/`, with its complete static webpage, 252 question cards, local question/answer audio, pictures, videos and tests.
+
+Once GitHub Pages is enabled for this repository, open <https://leahcoding.github.io/dutch-study/speaking/>. For local setup, see [speaking/README.md](speaking/README.md). Run its checks with `npm run test:speaking`.
+
 ## Open the website
 
 This standalone repository is prepared for GitHub Pages. Once published, visitors can open the website directly without downloading files or signing in to GitHub or ChatGPT.

@@ -6,6 +6,7 @@
   "scripts": {
     "build": "python3 scripts/build.py",
     "test": "python3 scripts/check.py",
+    "test:speaking": "node --test speaking/tests/*.test.cjs",
     "test:browser": "node tests/browser.cjs"
   },
   "devDependencies": {
