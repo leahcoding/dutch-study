@@ -1,15 +1,16 @@
 {
-  "name": "knm-en-tr",
+  "name": "dutch-study",
   "version": "0.1.1",
   "private": true,
-  "description": "Dutch KNM study cards with English and Turkish explanations",
+  "description": "Dutch study websites: KNM and speaking practice",
   "scripts": {
-    "build": "python3 scripts/build.py",
-    "test": "python3 scripts/check.py",
+    "build": "python3 knm/scripts/build.py",
+    "test": "python3 knm/scripts/check.py",
     "test:speaking": "node --test speaking/tests/*.test.cjs",
-    "test:browser": "node tests/browser.cjs"
+    "test:browser": "node knm/tests/browser.cjs"
   },
   "devDependencies": {
     "playwright": "1.58.2"
   }
 }
+
