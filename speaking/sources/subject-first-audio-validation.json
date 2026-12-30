@@ -1,0 +1,248 @@
+{
+  "3": {
+    "text": "Mijn familie is klein. Ik heb een zus. Wij bellen vaak. Wij praten graag. Wij eten soms samen. Ik vind dat leuk.",
+    "spoken": "Mijn familie is klein Ik heb een zus Wij bellen vaak Wij praten graag Wij eten soms samen Ik vind dat leuk",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "e44ccc9c58a9c3de568fed1176b28212a752f8cd2bc11b7ad168d909f46c393f"
+  },
+  "4": {
+    "text": "Mijn dag begint om acht uur. Ik drink eerst water. Ik eet daarna brood. Ik ga naar mijn werk. Ik ga met de fiets. Ik vind dat fijn.",
+    "spoken": "Mijn dag begint om acht uur Ik drink eerst water Ik eet daarna brood Ik ga naar mijn werk Ik ga met de fiets Ik vind dat fijn",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "f288122f8a77589c6f168c7370c833677df946c5a345c50451d6fa950b8c20e5"
+  },
+  "8": {
+    "text": "Hij gaat met de fiets naar zijn werk. Dat duurt tien minuten. Zijn werk is dichtbij. Hij fietst elke dag. Hij vindt dat fijn.",
+    "spoken": "Hij gaat met de fiets naar zijn werk Dat duurt tien minuten Zijn werk is dichtbij Hij fietst elke dag Hij vindt dat fijn",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "f39786366cadb2ba8a3765ce8e5f6f6bc34d50b3a4425a62de5fc9e4fdd06ce0"
+  },
+  "5": {
+    "text": "Ik woon in Nederland. Mijn straat is rustig. Ik praat vaak met mijn buren. Wij eten soms samen bij mij thuis. Ik vind dat leuk. Ik praat graag met mensen. Ik deel graag lekker eten met anderen.",
+    "spoken": "Ik woon in Nederland Mijn straat is rustig Ik praat vaak met mijn buren Wij eten soms samen bij mij thuis Ik vind dat leuk Ik praat graag met mensen Ik deel graag lekker eten met anderen",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "fd3ae0ea48dcedf7bf06d07c4ab234b8ad8ce4a344a72c62875d881deaa181ec"
+  },
+  "11": {
+    "text": "Hij kijkt eerst naar de banden. Hij kijkt daarna naar de olie. Hij maakt de auto schoon. De auto is daarna schoon.",
+    "spoken": "Hij kijkt eerst naar de banden Hij kijkt daarna naar de olie Hij maakt de auto schoon De auto is daarna schoon",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "76da3d97b7eae1f9acc6173f9a723cad74aa96ebac27e397a018b9ca67ba7630"
+  },
+  "17": {
+    "text": "Ik woon in Nederland. Ik praat vaak met mijn buren. Wij eten soms samen.",
+    "spoken": "Ik woon in Nederland Ik praat vaak met mijn buren Wij eten soms samen",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "96c20151b831ac3b50711f62b1ab92e16545a24630e9cf2b11398024cc6776b1"
+  },
+  "23": {
+    "text": "Vrienden komen soms bij mij thuis. Wij eten samen.",
+    "spoken": "Vrienden komen soms bij mij thuis Wij eten samen",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "d63a76a788aee1d7152e6dc2534980bb53c14a75394cd13fbee3514847c52cbd"
+  },
+  "26": {
+    "text": "Ik woon graag in Amsterdam. De stad heeft winkels en parken.",
+    "spoken": "Ik woon graag in Amsterdam De stad heeft winkels en parken",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "3e92c2e9b08d72f3df7a25af60656f040d0720fd6d6e7dbe91e158d3c4b6441e"
+  },
+  "27": {
+    "text": "Ik ben soms boos in het verkeer. Ik blijf dan rustig.",
+    "spoken": "Ik ben soms boos in het verkeer Ik blijf dan rustig",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "44e76f5cbb46773be19624a2e3557330aa19352ac21f90d9cff56979eee41127"
+  },
+  "29": {
+    "text": "De hoofdstad van China is Beijing. De stad heeft veel winkels.",
+    "spoken": "De hoofdstad van China is Beijing De stad heeft veel winkels",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "fdc1bd155104648b7f3fbb80a34441c34755712052f5d851810c5307b6b311bd"
+  },
+  "36": {
+    "text": "Ik vind regen niet fijn. Het is vaak warm in China.",
+    "spoken": "Ik vind regen niet fijn Het is vaak warm in China",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "5e0acf052d2bdad30dc214b9f95f3e3a43982d12371ff43bf4e72097cd91d5b4"
+  },
+  "41": {
+    "text": "Kinderen leren lezen en schrijven. Ik vind dat belangrijk.",
+    "spoken": "Kinderen leren lezen en schrijven Ik vind dat belangrijk",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "fbf51a897689e04dd017ded92220a53414e53f90923553e1193bd5a7d5a778a5"
+  },
+  "44": {
+    "text": "Ik ben graag in de stad. De stad heeft veel winkels.",
+    "spoken": "Ik ben graag in de stad De stad heeft veel winkels",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "ed11e7744307868bab9a5aed22da65299c3d8708e78afac9d22348873edd505d"
+  },
+  "52": {
+    "text": "Het weer in Nederland is vaak nat. Het is vaak warm in China.",
+    "spoken": "Het weer in Nederland is vaak nat Het is vaak warm in China",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "9bb49b3b91f408874bd91e779730ec9ffd113f03229d87379735da88179b8a7d"
+  },
+  "59": {
+    "text": "Ik fiets graag in het park. Het is daar rustig.",
+    "spoken": "Ik fiets graag in het park Het is daar rustig",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "56e3c02b5f2876be1e18ed09da739b5e04a304859f073c98291cbb7a6a5aa459"
+  },
+  "60": {
+    "text": "Ik werk nu in een winkel. Ik werkte vroeger in een hotel.",
+    "spoken": "Ik werk nu in een winkel Ik werkte vroeger in een hotel",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "36017345649ba0704813d9a867c3ca410fe95641554240fe70339621cff79fe4"
+  },
+  "65": {
+    "text": "Ik ga morgen naar mijn werk. Ik begin om negen uur.",
+    "spoken": "Ik ga morgen naar mijn werk Ik begin om negen uur",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "75c5d421910a18b27336eebbb318aa62abf76c643b798ee46fdd432e92a21298"
+  },
+  "69": {
+    "text": "Het regent vaak in Nederland. Het is vaak warmer in China.",
+    "spoken": "Het regent vaak in Nederland Het is vaak warmer in China",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "546a5551edb3559b9d6ba47f93cf23fe8b093c41cf23194d52ecd43a9348809b"
+  },
+  "70": {
+    "text": "Ik wandel graag in de avond. Het is dan rustig.",
+    "spoken": "Ik wandel graag in de avond Het is dan rustig",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "5472dc7a3caf2f57a46b535da06823e32023f1bb0d44b4864373d068ae93d0e1"
+  },
+  "80": {
+    "text": "Ik werk het liefst in de ochtend. Ik ben dan fit.",
+    "spoken": "Ik werk het liefst in de ochtend Ik ben dan fit",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "49c754d648d72aaeccf1f46c2d2b43d952ef4a206aa5efd9b092691581b1be8e"
+  },
+  "73": {
+    "text": "Ik woon in een rustige straat. Ik vind dat fijn.",
+    "spoken": "Ik woon in een rustige straat Ik vind dat fijn",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "4ef51af27147d785ba7d4e28ad2f5e502b9c985359f3a028466cb3928a8ce286"
+  },
+  "94": {
+    "text": "Ik woon nu in een appartement. Ik woonde vroeger in een huis.",
+    "spoken": "Ik woon nu in een appartement Ik woonde vroeger in een huis",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "086c4eaf115399ee982257c06d5e5395bdcce0e8ab516e3208f0405773ebc1e5"
+  },
+  "111": {
+    "text": "Ik ben soms boos in de file. Ik vind dat niet fijn.",
+    "spoken": "Ik ben soms boos in de file Ik vind dat niet fijn",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "9ea4b051626449b0cf6dd29c6374f03dd457b3d4d1df576935c938ea8441fcbb"
+  },
+  "121": {
+    "text": "Ik krijg graag bloemen. Ik vind dat leuk.",
+    "spoken": "Ik krijg graag bloemen Ik vind dat leuk",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "a21dee1eb5f548fb39649eb1c42586a8e1df8a4a01bc9f82cc89a1e85a2db33c"
+  },
+  "127": {
+    "text": "De koffie ligt op het toetsenbord. Zij moet een nieuw toetsenbord kopen.",
+    "spoken": "De koffie ligt op het toetsenbord Zij moet een nieuw toetsenbord kopen",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "ea5a5f4eb3769ef12508da05a839add29b8a669a49cfa65a3b2ef368cd4c4c6d"
+  },
+  "138": {
+    "text": "Ik ben soms te laat door de file. Ik bel dan mijn baas.",
+    "spoken": "Ik ben soms te laat door de file Ik bel dan mijn baas",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "e08917aebfa399a0709a0573b6b4eb9bb8b030b26d6d02794e8f96b719949b5e"
+  },
+  "136": {
+    "text": "Ik vind regen niet fijn. Het is vaak zonnig in China.",
+    "spoken": "Ik vind regen niet fijn Het is vaak zonnig in China",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "aa486f009326ea374817947792bf0500015af7de5587fdf89eb77c7e6631288d"
+  },
+  "149": {
+    "text": "Ik ga morgen om negen uur naar school.",
+    "spoken": "Ik ga morgen om negen uur naar school",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "9f31b048f363874ec21c07f46a98b0e0417ed4570f179574128276c5acf23dfe"
+  },
+  "141": {
+    "text": "Ik woon liever in de stad. De stad heeft winkels en restaurants.",
+    "spoken": "Ik woon liever in de stad De stad heeft winkels en restaurants",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "13f39fac5d01ee515505a638f5180e545710ba18ebeffd95e29052c7658cf513"
+  },
+  "161": {
+    "text": "Het is warmer in China. Ik houd van de zon.",
+    "spoken": "Het is warmer in China Ik houd van de zon",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "89993a93463f7087bc590bf11dc71e105875123c7cab585ffaae3933bfd148db"
+  },
+  "154": {
+    "text": "Ik werk liever in de zorg. Ik verdien daar niet veel.",
+    "spoken": "Ik werk liever in de zorg Ik verdien daar niet veel",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "e714f1d880dc30303c796b1aaf9426b37fc2b0c2668e37b8e8b1db61d47b50b1"
+  },
+  "172": {
+    "text": "Ik wandel graag in het weekend. Ik vind dat leuk.",
+    "spoken": "Ik wandel graag in het weekend Ik vind dat leuk",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "bca49005494139afd467e82c6f1fed5679e10dbef95c3276e1b63c9afcd970fa"
+  },
+  "175": {
+    "text": "Hij heeft een rugzak. Hij gaat misschien naar Bali.",
+    "spoken": "Hij heeft een rugzak Hij gaat misschien naar Bali",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "411c77b6513cf4c777bff4b732fb7d8ac2f49cf19e5eb426a99ac00d37af1661"
+  },
+  "186": {
+    "text": "Ik vind regen niet erg. Het regent soms in mijn stad.",
+    "spoken": "Ik vind regen niet erg Het regent soms in mijn stad",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "aba22941d883d9a93212f685346be4342fb448fc90c345ab741a3e73015bb282"
+  },
+  "191": {
+    "text": "Hij loopt en fietst. Hij neemt daarna een douche.",
+    "spoken": "Hij loopt en fietst Hij neemt daarna een douche",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "1dff29aa870f2b8f5750e0cf4c1ef7108d19c32b5dba0ceccb7813bd22c231cb"
+  },
+  "194": {
+    "text": "Ik houd het meest van de stad. De stad heeft veel winkels.",
+    "spoken": "Ik houd het meest van de stad De stad heeft veel winkels",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "989bc459e80fc1d34cdbb9dfa654f147d2db5cbe5fe19e2acee9a7e11ad6d39d"
+  },
+  "195": {
+    "text": "Ik wil graag in Indonesië wonen. Het eten is daar lekker.",
+    "spoken": "Ik wil graag in Indonesië wonen Het eten is daar lekker",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "b5c10af6e430d8c376e3aa1959e2ce372008c845c3e852ca868422a5078ec2be"
+  },
+  "223": {
+    "text": "Ik luister graag naar muziek. Ik vind dat leuk.",
+    "spoken": "Ik luister graag naar muziek Ik vind dat leuk",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "bb8b1b886f2edd1c849cac072ce5f8e32845752d58deadf604f5613348be9d5e"
+  },
+  "230": {
+    "text": "Ik was liever het haar. Ik vind dat makkelijk.",
+    "spoken": "Ik was liever het haar Ik vind dat makkelijk",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "06ebcd7d0a79427446a4742ad6ae6c457326064d67af8b777e3470d324c7d9f5"
+  },
+  "245": {
+    "text": "Ik praat liever met een kleine groep. Ik vind dat makkelijk.",
+    "spoken": "Ik praat liever met een kleine groep Ik vind dat makkelijk",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "760562b510ab8d97c6221538a61a351cdb096b1f5b32d06e8f4204f0cf9044cd"
+  },
+  "46": {
+    "text": "Ja, ik koop soms boeken. Ze zijn niet duur.",
+    "spoken": "Ja ik koop soms boeken Ze zijn niet duur",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "8be45e1ad037d6f5915c0796667a9a5727bbb3179167c9d1170c23de6d325076"
+  }
+}

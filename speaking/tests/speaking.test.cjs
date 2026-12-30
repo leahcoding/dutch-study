@@ -13,7 +13,7 @@ function speaking() {
 
 test('keeps the original twelve cards and adds all seven twelve-card Ad Appel practice decks', () => {
   const cards = speaking()?.cards;
-  assert.equal(cards?.length, 252);
+  assert.equal(cards?.filter(card => card.deckId !== "network").length, 252);
   for (const card of cards) {
     assert.ok(card.topic && card.question && card.questionZh && card.answer && card.answerZh);
   }
@@ -115,6 +115,7 @@ test('speaking script does not reserve a global speakingCards declaration', () =
   const source = fs.readFileSync(require.resolve('../dist/speaking.js'), 'utf8');
   const context = vm.createContext({ window: {} });
   vm.runInContext(fs.readFileSync(require.resolve('../dist/duo.js'), 'utf8'), context);
+  vm.runInContext(fs.readFileSync(require.resolve('../dist/network.js'), 'utf8'), context);
   vm.runInContext(source, context);
   assert.doesNotThrow(() => vm.runInContext('const speakingCards = [];', context));
 });

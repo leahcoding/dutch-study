@@ -1,106 +1,11 @@
-const groups = [
-  { name: "连接词", cards: [
-    ["en", "和"], ["maar", "但是"], ["of", "或者"],
-    ["want", "因为", "后面是正常语序", "Ik blijf thuis, want het regent."],
-    ["omdat", "因为", "从句的动词放句尾", "Ik blijf thuis omdat het regent."],
-    ["dus", "所以"], ["daarom", "因此"], ["bovendien", "此外"],
-    ["eerst", "首先"], ["daarna", "然后"], ["ten slotte", "最后"],
-    ["als", "如果"], ["hoewel", "虽然"], ["bijvoorbeeld", "例如"]
-  ] },
-  { name: "书信 / 邮件", cards: [
-    ["Beste…", "亲爱的…"], ["Geachte…", "尊敬的…"],
-    ["Ik schrijf je omdat…", "我写信是因为…"], ["Kunt u… ?", "您能……吗？"],
-    ["Alvast bedankt", "先谢谢"], ["Graag", "希望；乐意"],
-    ["de afspraak", "约定；预约"], ["de uitnodiging", "邀请"],
-    ["Met vriendelijke groet", "此致"], ["Groetjes", "问候（非正式）"]
-  ] },
-  { name: "表达观点", cards: [
-    ["Ik vind…", "我觉得…"], ["Volgens mij…", "依我看…"],
-    ["Ik denk dat…", "我认为…"], ["Eigenlijk", "其实"],
-    ["leuk", "有趣"], ["handig", "方便"], ["moeilijk", "难"], ["jammer", "可惜"]
-  ] },
-  { name: "时间 / 频率", cards: [
-    ["vandaag", "今天"], ["gisteren", "昨天"], ["morgen", "明天"],
-    ["vorige week", "上周"], ["volgende week", "下周"],
-    ["altijd", "总是"], ["meestal", "通常"], ["vaak", "经常"],
-    ["soms", "有时"], ["nooit", "从不"]
-  ] },
-  { name: "常用动词", cards: [
-    ["wonen", "住"], ["werken", "工作"], ["studeren", "学习"],
-    ["afspreken", "约定"], ["bellen", "打电话"], ["kopen", "买"],
-    ["reizen", "旅行"], ["helpen", "帮助"], ["vertellen", "讲述"],
-    ["willen", "想"], ["kunnen", "能"], ["moeten", "必须"]
-  ] },
-  { name: "生活话题名词", cards: [
-    ["het huis", "房子"], ["de buurt", "社区"], ["het werk", "工作"],
-    ["de collega", "同事"], ["het weekend", "周末"], ["de vakantie", "假期"],
-    ["de trein", "火车"], ["de fiets", "自行车"], ["de winkel", "商店"],
-    ["het eten", "食物"], ["de huisarts", "家庭医生"], ["het weer", "天气"]
-  ] },
-  { name: "最近练的句子", cards: [
-    ["Ik wil mensen leren kennen.", "我想认识一些人。"],
-    ["Ik wil yoga doen, want het is gezond.", "我想做瑜伽，因为这很健康。"],
-    ["Ik wil muziek maken.", "我想创作音乐。"],
-    ["Ik luister graag naar muziek.", "我喜欢听音乐。"],
-    ["Ik wil naar muziek luisteren.", "我想听音乐。"],
-    ["Ik vind muziek leuk.", "我喜欢音乐。"],
-    ["Ik ga graag naar muziekfestivals.", "我喜欢去音乐节。"],
-    ["Ik sport graag.", "我喜欢运动。"],
-    ["Ik sport drie keer per week.", "我每周运动三次。"],
-    ["Sporten is goed voor mijn lichaam.", "运动对我的身体有好处。"],
-    ["Ik wil ook nieuwe mensen leren kennen.", "我也想认识新朋友。"],
-    ["Ik doe drie keer per week yoga.", "我每周做三次瑜伽。"]
-  ] },
-  { name: "换班", cards: [
-    ["Ik wil zondag vrij.", "我想周日休息。"],
-    ["Mijn zus komt uit Indonesië naar Nederland.", "我姐姐从印尼来荷兰。"],
-    ["Mijn zus komt zondag uit China.", "我姐姐周日从中国来。"],
-    ["U bent normaal op zondag vrij.", "您通常周日休息。"],
-    ["Kunt u zondag voor mij werken?", "您周日能替我上班吗？"],
-    ["Ik kan volgende week elke dag voor u werken.", "我下周哪天都能替您上班。"],
-    ["Laat het me weten.", "请告诉我。"]
-  ] },
-  { name: "衣服", cards: [
-    ["Ik draag het liefst mijn zwarte jas.", "我最喜欢穿我的黑色外套。"],
-    ["Ik draag hem vaak naar mijn werk.", "我经常穿它去上班。"],
-    ["De jas is mooi en van goede kwaliteit.", "这件外套漂亮，而且质量好。"]
-  ] },
-  { name: "借书", cards: [
-    ["Kunt u mij het boek Natuurkunde 1 lenen?", "您能把《Natuurkunde 1》借给我吗？"],
-    ["Ik heb het nodig voor mijn opleiding Techniek.", "我的技术课程需要这本书。"],
-    ["Ik geef het volgende week terug.", "我下周归还。"]
-  ] },
-  { name: "失窃报案", cards: [
-    ["Gisteravond was er een inbraak in mijn huis.", "昨晚我家遭了贼。"],
-    ["Mijn computer is gestolen.", "我的电脑被偷了。"],
-    ["De computer was in mijn slaapkamer.", "电脑原来在我的卧室。"],
-    ["Mijn horloge is ook weg.", "我的手表也不见了。"],
-    ["Het horloge was in de woonkamer.", "手表原来在客厅。"],
-    ["Een raam is kapot.", "一扇窗户坏了。"],
-    ["Ik denk dat de dieven door het raam kwamen.", "我想小偷是从窗户进来的。"]
-  ] },
-  { name: "向上司请假", cards: [
-    ["Ik wil volgende week dinsdag vrij.", "我想下周二请假。"],
-    ["Mijn zus komt uit Duitsland op bezoek.", "我姐姐从德国来探望我。"],
-    ["Is dat mogelijk?", "这样可以吗？"]
-  ] }
-];
-
 const $ = id => document.getElementById(id);
-const category = $("category");
-const card = $("card");
-const previous = $("previous");
-const next = $("next");
 const saved = (() => {
   try { return JSON.parse(localStorage.getItem("a2-writing-cards") || "{}"); }
   catch { return {}; }
 })();
-let groupIndex = Number.isInteger(saved.groupIndex) && saved.groupIndex >= 0 && saved.groupIndex < groups.length ? saved.groupIndex : 0;
-let cardIndex = Number.isInteger(saved.cardIndex) && saved.cardIndex >= 0 && saved.cardIndex < groups[groupIndex].cards.length ? saved.cardIndex : 0;
-let flipped = false;
 // Keep older decks in the source so they can be restored after the exam.
 const speakingCards = window.DutchSpeaking.cards.filter(item =>
-  item.deckId.startsWith("duo-official-") || item.deckId.startsWith("adappel-2025-")
+  item.deckId.startsWith("duo-official-") || item.deckId.startsWith("adappel-2025-") || item.deckId === "network"
 );
 const speakingDeck = $("speaking-deck");
 const speakingTopic = $("speaking-topic");
@@ -109,49 +14,33 @@ const requestedSpeakingDeck = new URLSearchParams(location.search).get("deck");
 let speakingDeckId = requestedSpeakingDeck || saved.speakingDeckId || "duo-official-1";
 let speakingTopicName = requestedSpeakingDeck ? "all" : saved.speakingTopicName || "all";
 let speakingIndex = !requestedSpeakingDeck && Number.isInteger(saved.speakingIndex) && saved.speakingIndex >= 0 && saved.speakingIndex < speakingCards.length ? saved.speakingIndex : 0;
+const validReviewIds = new Set(speakingCards.map(item => item.audioId));
+const initialReviewIds = (() => {
+  if (Array.isArray(saved.reviewIds)) return saved.reviewIds;
+  try {
+    const coach = JSON.parse(localStorage.getItem("dutch-cat-coach-v1") || "null");
+    return Object.entries(coach?.cards || {}).filter(([, item]) => ["again", "help"].includes(item?.rating)).map(([id]) => Number(id));
+  } catch { return []; }
+})();
+const reviewIds = new Set(initialReviewIds.filter(id => validReviewIds.has(id)));
+let reviewOnly = saved.reviewOnly === true && !requestedSpeakingDeck;
 let answerVisible = false;
 let questionVisible = false;
-let mode = saved.mode === "writing" ? "writing" : "speaking";
+const duoDecks = ["duo-official-1", "duo-official-2", "duo-official-3"];
+let practiceView = !requestedSpeakingDeck && saved.practiceView === "duo" ? "duo" : "library";
+let duoDeckId = duoDecks.includes(saved.duoDeckId) ? saved.duoDeckId : "duo-official-1";
+let librarySelection = saved.librarySelection || null;
+if (practiceView === "duo") {
+  speakingDeckId = duoDeckId;
+  speakingTopicName = "all";
+  reviewOnly = false;
+}
 let currentAudio = null;
 
-groups.forEach((group, index) => {
-  const option = document.createElement("option");
-  option.value = String(index);
-  option.textContent = group.name + " · " + group.cards.length;
-  category.append(option);
-});
-category.value = String(groupIndex);
-
 function persist() {
-  try { localStorage.setItem("a2-writing-cards", JSON.stringify({ groupIndex, cardIndex, speakingIndex, speakingDeckId, speakingTopicName, mode })); }
-  catch { /* Browsers with disabled storage can still use the cards. */ }
+  try { localStorage.setItem("a2-writing-cards", JSON.stringify({ speakingIndex, speakingDeckId, speakingTopicName, reviewIds: [...reviewIds], reviewOnly, practiceView, duoDeckId, librarySelection })); return true; }
+  catch { return false; }
 }
-
-function render() {
-  const group = groups[groupIndex];
-  const [term, meaning, note, example] = group.cards[cardIndex];
-  $("card-category").textContent = group.name;
-  $("face-label").textContent = flipped ? "中文释义" : "荷兰语";
-  $("card-term").textContent = flipped ? meaning : term;
-  $("card-note").textContent = flipped && note ? note : "";
-  $("card-note").hidden = !flipped || !note;
-  $("card-example").textContent = flipped && example ? example : "";
-  $("card-example").hidden = !flipped || !example;
-  $("card-hint").textContent = flipped ? "点一下看荷兰语" : "点一下看中文";
-  $("count").textContent = (cardIndex + 1) + " / " + group.cards.length;
-  $("progress").max = group.cards.length;
-  $("progress").value = cardIndex + 1;
-  card.classList.toggle("is-flipped", flipped);
-  card.setAttribute("aria-pressed", String(flipped));
-  card.setAttribute("aria-label", flipped ? "显示荷兰语" : "显示中文释义");
-  previous.disabled = cardIndex === 0;
-  next.disabled = cardIndex === group.cards.length - 1;
-}
-
-card.addEventListener("click", () => { flipped = !flipped; render(); });
-previous.addEventListener("click", () => { if (cardIndex > 0) { cardIndex--; flipped = false; persist(); render(); } });
-next.addEventListener("click", () => { if (cardIndex < groups[groupIndex].cards.length - 1) { cardIndex++; flipped = false; persist(); render(); } });
-category.addEventListener("change", () => { groupIndex = Number(category.value); cardIndex = 0; flipped = false; persist(); render(); });
 
 const deckNames = new Map(speakingCards.map(item => [item.deckId, item.deckName.replace("DUO 官方", "DUO 2024 官方")]));
 const deckRank = id => id.startsWith("duo-official-") ? 0 : id.startsWith("adappel-2025-") ? 1 : 2;
@@ -181,10 +70,11 @@ function fillTopicOptions() {
   allOption.textContent = "全部主题";
   speakingTopic.append(allOption);
   const deckCards = cardsInDeck();
+  const countedCards = deckCards.filter(item => !reviewOnly || reviewIds.has(item.audioId));
   window.DutchSpeaking.categories.filter(topic => deckCards.some(item => item.category === topic)).forEach(topic => {
     const option = document.createElement("option");
     option.value = topic;
-    option.textContent = topic + " · " + deckCards.filter(item => item.category === topic).length + "题";
+    option.textContent = topic + " · " + countedCards.filter(item => item.category === topic).length + "题";
     speakingTopic.append(option);
   });
   speakingTopicName = [...speakingTopic.children].some(option => option.value === previous) ? previous : "all";
@@ -192,7 +82,7 @@ function fillTopicOptions() {
 }
 
 function visibleSpeakingCards() {
-  return cardsInDeck().filter(item => speakingTopicName === "all" || item.category === speakingTopicName);
+  return cardsInDeck().filter(item => (!reviewOnly || reviewIds.has(item.audioId)) && (speakingTopicName === "all" || item.category === speakingTopicName));
 }
 
 function addSourceLinks(target, items) {
@@ -214,9 +104,26 @@ function renderSpeaking() {
   const visible = visibleSpeakingCards();
   if (speakingIndex >= visible.length) speakingIndex = 0;
   const item = visible[speakingIndex];
-  if (!item) return;
+  renderReviewControls(item);
+  $("speaking-card-content").hidden = !item;
+  $("review-empty").hidden = !!item;
+  $("review-empty").textContent = reviewIds.size === 0
+    ? "还没有需要再学的题。遇到不会的题，点“不会”就会收进这里。"
+    : "当前筛选下没有待复习的题，可以切换题库、主题，或将学习状态改为“全部题目”。";
+  if (!item) {
+    stopSpeech();
+    stopSourceVideo();
+    $("speaking-video-panel").open = false;
+    $("speaking-count").textContent = "0 / 0";
+    return;
+  }
   speakingDeck.value = speakingDeckId;
   speakingTopic.value = speakingTopicName;
+  $("speaking-source-note").textContent = item.sourceNote || "";
+  $("speaking-source-note").hidden = !item.sourceNote;
+  $("speaking-scene").hidden = !item.sceneDescription;
+  $("speaking-scene").open = false;
+  $("speaking-scene-text").textContent = item.sceneDescription || "";
   $("speaking-badge").textContent = item.questionType ? item.questionType + " · " + item.topic : item.topic;
   const sourceLink = $("speaking-source");
   sourceLink.hidden = !item.sourceUrl;
@@ -226,15 +133,18 @@ function renderSpeaking() {
   $("speaking-video-panel").open = false;
   $("speaking-video-panel").hidden = !(item.sourceEmbedUrl || item.sourceVideo);
   stopSourceVideo();
+  $("speaking-question-label").textContent = item.questionOrigin === "scenario-prompt" ? "荷兰语练习题" : "荷兰语原题";
   $("speaking-question").textContent = item.question;
-  $("laifu-question").textContent = item.question;
   $("speaking-question-zh").textContent = item.questionZh;
   $("speaking-answer").textContent = item.answer;
   $("speaking-answer-zh").textContent = item.answerZh;
+  renderExpansions(item);
+  renderHealthReference(item);
   const picture = $("speaking-image");
   const picturePanel = $("speaking-image-panel");
   const gallery = $("speaking-images");
   gallery.replaceChildren();
+  gallery.classList.toggle("ai-picture-gallery", !!item.aiGenerated);
   $("speaking-image-note").textContent = item.imageNote || "练习示意图 · 非考试原图";
   if (item.images?.length) {
     picture.removeAttribute("src");
@@ -243,7 +153,7 @@ function renderSpeaking() {
     item.images.forEach((src, index) => {
       const image = document.createElement("img");
       image.src = src;
-      image.alt = item.sourceTitle + " · " + item.topic + " · 图片 " + (index + 1);
+      image.alt = item.aiGenerated ? item.imageAlt + " · AI 练习图 " + (index + 1) : item.sourceTitle + " · " + item.topic + " · 图片 " + (index + 1);
       image.loading = "lazy";
       gallery.append(image);
     });
@@ -267,6 +177,186 @@ function renderSpeaking() {
   $("speaking-progress").value = speakingIndex + 1;
   $("speaking-previous").disabled = speakingIndex === 0;
   $("speaking-next").disabled = speakingIndex === visible.length - 1;
+}
+
+function renderReviewControls(item) {
+  const scopedCards = cardsInDeck().filter(card => speakingTopicName === "all" || card.category === speakingTopicName);
+  $("speaking-status").value = reviewOnly ? "review" : "all";
+  $("status-all-option").textContent = "全部题目 · " + scopedCards.length + " 题";
+  $("status-review-option").textContent = "还要再学 · " + scopedCards.filter(card => reviewIds.has(card.audioId)).length + " 题";
+  const needed = !!item && reviewIds.has(item.audioId);
+  $("review-again").textContent = needed ? "不会 · 已加入再学" : "不会 · 加入再学";
+  $("review-again").setAttribute("aria-pressed", String(needed));
+  $("review-known").disabled = !needed;
+  $("review-card-status").textContent = needed ? "这题在再学池里，学会后点“会了”移出。" : "不会的题可以先收起来，之后集中复习。";
+}
+
+function markForReview(id, needed) {
+  if (!validReviewIds.has(id)) return;
+  const current = visibleSpeakingCards()[speakingIndex];
+  if (needed) reviewIds.add(id);
+  else reviewIds.delete(id);
+  const stored = persist();
+  if (reviewOnly && !needed) {
+    answerVisible = false;
+    questionVisible = false;
+    stopSpeech();
+    fillTopicOptions();
+    speakingIndex = Math.min(speakingIndex, Math.max(0, visibleSpeakingCards().length - 1));
+    renderSpeaking();
+    persist();
+  } else {
+    renderReviewControls(current);
+  }
+  $("review-message").textContent = (needed ? "已加入再学池。" : "已移出再学池。") + (stored ? "" : "浏览器无法保存，关闭网页后标记可能丢失。");
+}
+
+$("speaking-status").addEventListener("change", () => {
+  reviewOnly = $("speaking-status").value === "review";
+  speakingIndex = 0;
+  answerVisible = false;
+  questionVisible = false;
+  stopSpeech();
+  fillTopicOptions();
+  renderSpeaking();
+  persist();
+  $("review-message").textContent = reviewOnly ? "已筛选还要再学的题。" : "已显示当前题库和主题的全部题目。";
+});
+
+$("review-again").addEventListener("click", () => {
+  const item = visibleSpeakingCards()[speakingIndex];
+  if (item) markForReview(item.audioId, true);
+});
+$("review-known").addEventListener("click", () => {
+  const item = visibleSpeakingCards()[speakingIndex];
+  if (item) markForReview(item.audioId, false);
+});
+
+function renderHealthReference(item) {
+  const panel = $("health-reference");
+  const body = $("health-reference-groups");
+  panel.open = false;
+  body.replaceChildren();
+  panel.hidden = !answerVisible || item.category !== "健康与运动" || !window.DutchHealth;
+  if (panel.hidden) return;
+  $("health-pronoun-note").textContent = window.DutchHealth.pronounNote;
+  window.DutchHealth.groups.forEach((group, index) => {
+    const section = document.createElement("details");
+    section.className = "health-group";
+    section.open = index === 0;
+    const heading = document.createElement("summary");
+    heading.textContent = group.title;
+    const listen = document.createElement("button");
+    listen.type = "button";
+    listen.className = "audio-button";
+    listen.textContent = "🔊 听这组对照";
+    listen.setAttribute("aria-label", "听健康表达：" + group.title);
+    listen.addEventListener("click", () => playExpansion(group));
+    const note = document.createElement("p");
+    note.className = "health-note";
+    note.textContent = group.note;
+    const table = document.createElement("table");
+    table.className = "health-table";
+    const head = document.createElement("thead");
+    const titles = document.createElement("tr");
+    ["场景", "我", "他"].forEach(label => {
+      const cell = document.createElement("th");
+      cell.setAttribute("scope", "col");
+      cell.textContent = label;
+      titles.append(cell);
+    });
+    head.append(titles);
+    const rows = document.createElement("tbody");
+    group.rows.forEach(([scene, first, firstZh, third, thirdZh]) => {
+      const row = document.createElement("tr");
+      const label = document.createElement("th");
+      label.setAttribute("scope", "row");
+      label.textContent = scene;
+      row.append(label);
+      [[first, firstZh, "我"], [third, thirdZh, "他"]].forEach(([nl, zh, person]) => {
+        const cell = document.createElement("td");
+        cell.setAttribute("data-person", person);
+        const dutch = document.createElement("span");
+        dutch.lang = "nl";
+        dutch.className = "health-dutch";
+        dutch.textContent = nl;
+        const chinese = document.createElement("span");
+        chinese.className = "health-chinese";
+        chinese.textContent = zh;
+        cell.append(dutch, chinese);
+        row.append(cell);
+      });
+      rows.append(row);
+    });
+    table.append(head, rows);
+    section.append(heading, listen, note, table);
+    body.append(section);
+  });
+}
+
+function renderExpansions(item) {
+  const panel = $("speaking-expansions");
+  const body = $("speaking-expansion-groups");
+  panel.open = false;
+  body.replaceChildren();
+  const groups = answerVisible ? window.DutchExpansions?.forCard(item) || [] : [];
+  panel.hidden = groups.length === 0;
+  groups.forEach(group => {
+    const section = document.createElement("section");
+    section.className = "expansion-group";
+    const header = document.createElement("div");
+    header.className = "expansion-heading";
+    const title = document.createElement("h3");
+    title.textContent = group.title;
+    const listen = document.createElement("button");
+    listen.type = "button";
+    listen.className = "audio-button";
+    listen.textContent = "🔊 听这组";
+    listen.setAttribute("aria-label", "听同类表达：" + group.title);
+    listen.addEventListener("click", () => playExpansion(group));
+    header.append(title, listen);
+    section.append(header);
+    if (group.note) {
+      const note = document.createElement("p");
+      note.className = "expansion-note";
+      note.textContent = group.note;
+      section.append(note);
+    }
+    const list = document.createElement("ul");
+    list.className = "expansion-list";
+    group.items.forEach(([nl, zh]) => {
+      const row = document.createElement("li");
+      const dutch = document.createElement("span");
+      dutch.className = "expansion-dutch";
+      dutch.lang = "nl";
+      dutch.textContent = nl;
+      const chinese = document.createElement("span");
+      chinese.className = "expansion-chinese";
+      chinese.textContent = zh;
+      row.append(dutch, chinese);
+      list.append(row);
+    });
+    section.append(list);
+    body.append(section);
+  });
+}
+
+function playExpansion(group) {
+  if (!answerVisible) return;
+  stopSpeech();
+  $("speaking-video-panel").open = false;
+  stopSourceVideo();
+  const audio = new Audio(group.audio + (group.audioVersion ? "?v=" + encodeURIComponent(group.audioVersion) : ""));
+  currentAudio = audio;
+  audio.onended = () => { if (currentAudio === audio) stopSpeech(); };
+  audio.onerror = () => {
+    if (currentAudio === audio) $("speech-status").textContent = "拓展音频加载失败，请刷新后重试。";
+  };
+  $("speech-status").textContent = "正在听同类表达：" + group.title;
+  const playback = audio.play();
+  if (playback?.catch) playback.catch(() => {
+    if (currentAudio === audio) $("speech-status").textContent = "无法播放音频，请再点一次。";
+  });
 }
 
 function stopSpeech() {
@@ -302,17 +392,58 @@ $("speaking-video-panel").addEventListener("toggle", () => {
   }
 });
 
-function setMode(nextMode) {
-  mode = nextMode;
-  stopSpeech();
-  $("speaking-video-panel").open = false;
-  stopSourceVideo();
-  $("speaking-study").hidden = mode !== "speaking";
-  $("writing-study").hidden = mode !== "writing";
-  $("mode-speaking").setAttribute("aria-current", mode === "speaking" ? "page" : "false");
-  $("mode-writing").setAttribute("aria-current", mode === "writing" ? "page" : "false");
-  persist();
+function renderPracticeView() {
+  $("practice-library").setAttribute("aria-current", practiceView === "library" ? "page" : "false");
+  $("practice-duo").setAttribute("aria-current", practiceView === "duo" ? "page" : "false");
+  $("library-options").hidden = practiceView !== "library";
+  $("duo-options").hidden = practiceView !== "duo";
+  $("duo-exam").value = duoDeckId;
 }
+
+function resetPracticeCard() {
+  answerVisible = false;
+  questionVisible = false;
+  stopSpeech();
+  stopSourceVideo();
+  fillTopicOptions();
+  renderPracticeView();
+  persist();
+  renderSpeaking();
+}
+
+function selectLibrary() {
+  if (practiceView === "duo" && librarySelection) {
+    ({ speakingDeckId, speakingTopicName, speakingIndex, reviewOnly } = librarySelection);
+  }
+  practiceView = "library";
+  $("library-options").open = true;
+  resetPracticeCard();
+}
+
+function selectDuo() {
+  if (practiceView === "library") {
+    librarySelection = { speakingDeckId, speakingTopicName, speakingIndex, reviewOnly };
+    speakingIndex = 0;
+  }
+  practiceView = "duo";
+  speakingDeckId = duoDeckId;
+  speakingTopicName = "all";
+  reviewOnly = false;
+  resetPracticeCard();
+}
+
+$("practice-library").addEventListener("click", selectLibrary);
+$("practice-duo").addEventListener("click", selectDuo);
+$("duo-exam").addEventListener("change", () => {
+  duoDeckId = $("duo-exam").value;
+  if (!duoDecks.includes(duoDeckId)) duoDeckId = "duo-official-1";
+  speakingIndex = 0;
+  selectDuo();
+});
+$("duo-restart").addEventListener("click", () => {
+  speakingIndex = 0;
+  resetPracticeCard();
+});
 
 function changeSpeaking(step) {
   const nextIndex = speakingIndex + step;
@@ -320,18 +451,14 @@ function changeSpeaking(step) {
   speakingIndex = nextIndex;
   answerVisible = false;
   questionVisible = false;
-  window.DutchCompanion?.onManualNavigation?.();
   stopSpeech();
   persist();
   renderSpeaking();
 }
 
-$("mode-speaking").addEventListener("click", () => setMode("speaking"));
-$("mode-writing").addEventListener("click", () => setMode("writing"));
 $("speaking-previous").addEventListener("click", () => changeSpeaking(-1));
 $("speaking-next").addEventListener("click", () => changeSpeaking(1));
 speakingDeck.addEventListener("change", () => {
-  window.DutchCompanion?.onManualNavigation?.();
   speakingDeckId = speakingDeck.value;
   speakingTopicName = "all";
   fillTopicOptions();
@@ -343,7 +470,6 @@ speakingDeck.addEventListener("change", () => {
   renderSpeaking();
 });
 speakingTopic.addEventListener("change", () => {
-  window.DutchCompanion?.onManualNavigation?.();
   speakingTopicName = speakingTopic.value;
   speakingIndex = 0;
   answerVisible = false;
@@ -353,19 +479,21 @@ speakingTopic.addEventListener("change", () => {
   renderSpeaking();
 });
 $("reveal-answer").addEventListener("click", () => {
-  window.DutchCompanion?.onHelp?.();
   answerVisible = !answerVisible;
   if (!answerVisible) stopSpeech();
   renderSpeaking();
 });
 
 function playSpeech(kind) {
-  if (kind === "answer") window.DutchCompanion?.onHelp?.();
   stopSpeech();
   $("speaking-video-panel").open = false;
   stopSourceVideo();
-  const number = String(visibleSpeakingCards()[speakingIndex].audioId).padStart(2, "0");
-  const audio = new Audio(`./audio/speaking/${number}-${kind}.mp3`);
+  const item = visibleSpeakingCards()[speakingIndex];
+  if (!item) return;
+  const number = String(item.audioId).padStart(2, "0");
+  const audioVersion = kind === "question" ? item.questionAudioVersion : item.answerAudioVersion;
+  const version = audioVersion ? "?v=" + encodeURIComponent(audioVersion) : "";
+  const audio = new Audio(`./audio/speaking/${number}-${kind}.mp3` + version);
   currentAudio = audio;
   audio.onended = () => { if (currentAudio === audio) stopSpeech(); };
   audio.onerror = () => {
@@ -381,26 +509,23 @@ function playSpeech(kind) {
 $("speak-question").addEventListener("click", () => playSpeech("question"));
 $("speak-answer").addEventListener("click", () => playSpeech("answer"));
 document.addEventListener("keydown", event => {
-  if (event.target.tagName === "SELECT") return;
-  if (window.DutchCompanion?.isActive?.()) return;
-  if (mode === "speaking") {
-    if (event.key === "ArrowLeft") $("speaking-previous").click();
-    if (event.key === "ArrowRight") $("speaking-next").click();
-  } else {
-    if (event.key === "ArrowLeft") previous.click();
-    if (event.key === "ArrowRight") next.click();
-  }
+  if (["SELECT", "INPUT", "TEXTAREA", "BUTTON", "SUMMARY"].includes(event.target.tagName)) return;
+  if (event.key === "ArrowLeft") $("speaking-previous").click();
+  if (event.key === "ArrowRight") $("speaking-next").click();
 });
-render();
 renderSpeaking();
-setMode("speaking");
+renderPracticeView();
+persist();
 
 window.DutchPractice = {
   cards: speakingCards,
   current: () => visibleSpeakingCards()[speakingIndex],
+  markForReview,
   showCard(id) {
     const index = speakingCards.findIndex(item => item.audioId === id);
     if (index < 0) return false;
+    reviewOnly = false;
+    $("review-message").textContent = "";
     speakingDeckId = "all";
     speakingTopicName = "all";
     speakingIndex = index;
@@ -418,5 +543,5 @@ window.DutchPractice = {
   playQuestion: () => playSpeech("question"),
   playAnswer: () => playSpeech("answer"),
   stop: () => { stopSpeech(); stopSourceVideo(); },
-  speakingMode: () => setMode("speaking")
+  speakingMode: selectLibrary
 };

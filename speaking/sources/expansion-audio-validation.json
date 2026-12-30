@@ -1,0 +1,398 @@
+{
+  "destinations": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik ga naar school. Ik ga naar mijn werk. Ik ga naar de winkel. Ik ga naar het station. Ik ga naar het park. Ik ga naar huis.",
+    "spoken": "Ik ga naar school Ik ga naar mijn werk Ik ga naar de winkel Ik ga naar het station Ik ga naar het park Ik ga naar huis",
+    "sha256": "28bbb369a4ab847bfb1cab8bd8134d413b6f4a877bf00f5ace22da02db92b48a"
+  },
+  "transport": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik ga met de auto. Ik ga met de trein. Ik ga met het vliegtuig. Ik ga met de metro. Ik ga met de taxi. Ik ga met de bus. Ik ga met de fiets. Ik ga te voet. Ik rijd auto.",
+    "spoken": "Ik ga met de auto Ik ga met de trein Ik ga met het vliegtuig Ik ga met de metro Ik ga met de taxi Ik ga met de bus Ik ga met de fiets Ik ga te voet Ik rijd auto",
+    "sha256": "8218d155c497873d90fe51db097c342ffbb2b5a90462b9f959e59af06590def6"
+  },
+  "travel": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik ga naar China. Ik ga naar Spanje. Ik ga naar Italië. Ik ga naar Frankrijk. Ik ga naar Indonesië. Ik ga naar Nederland.",
+    "spoken": "Ik ga naar China Ik ga naar Spanje Ik ga naar Italië Ik ga naar Frankrijk Ik ga naar Indonesië Ik ga naar Nederland",
+    "sha256": "3657c1a236accffcab5844d4b4cffb1ef10e3027d1f2967e755baf63e5d688a9"
+  },
+  "companions": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik ga met mijn partner. Ik ga met mijn familie. Ik ga met mijn vrienden. Ik ga met mijn moeder. Ik ga met mijn zus.",
+    "spoken": "Ik ga met mijn partner Ik ga met mijn familie Ik ga met mijn vrienden Ik ga met mijn moeder Ik ga met mijn zus",
+    "sha256": "a9baa55abbbe7e9099e05947d1c093998d2d958b851ee00ceb6726142a85c97a"
+  },
+  "frequency": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik doe dat elke dag. Ik doe dat elke week. Ik doe dat elke maand. Ik doe dat één keer per week. Ik doe dat twee keer per week. Ik doe dat drie keer per week.",
+    "spoken": "Ik doe dat elke dag Ik doe dat elke week Ik doe dat elke maand Ik doe dat één keer per week Ik doe dat twee keer per week Ik doe dat drie keer per week",
+    "sha256": "1b5de840ce007bd2113dc54f5ce85c14bd0a6eea23556cec4aa3c34a30b6cfb3"
+  },
+  "dayparts": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik werk in de ochtend. Ik werk in de middag. Ik werk in de avond. Ik werk overdag. Ik werk 's nachts.",
+    "spoken": "Ik werk in de ochtend Ik werk in de middag Ik werk in de avond Ik werk overdag Ik werk 's nachts",
+    "sha256": "3480450c5dbebf3010bf44f11652de0b29ebde6524780489475720543c235737"
+  },
+  "duration": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik doe dit al een week. Ik doe dit al een maand. Ik doe dit al drie maanden. Ik doe dit al een jaar. Ik doe dit al twee jaar.",
+    "spoken": "Ik doe dit al een week Ik doe dit al een maand Ik doe dit al drie maanden Ik doe dit al een jaar Ik doe dit al twee jaar",
+    "sha256": "b362bef785c3338afcd7c91105c0df5eb461196a0c9bcb711c92f6a4ba4a98d1"
+  },
+  "studyPlaces": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik leer thuis. Ik leer op school. Ik leer in de bibliotheek. Ik leer in mijn kamer. Ik leer in het park.",
+    "spoken": "Ik leer thuis Ik leer op school Ik leer in de bibliotheek Ik leer in mijn kamer Ik leer in het park",
+    "sha256": "e8945a0a8fd9385fed7ae282746293e2f6d82472ce6aaf0e9c5df35d65a7845b"
+  },
+  "weekdays": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik werk op maandag. Ik werk op dinsdag. Ik werk op woensdag. Ik werk op donderdag. Ik werk op vrijdag. Ik werk op zaterdag. Ik werk op zondag.",
+    "spoken": "Ik werk op maandag Ik werk op dinsdag Ik werk op woensdag Ik werk op donderdag Ik werk op vrijdag Ik werk op zaterdag Ik werk op zondag",
+    "sha256": "4bd62cb38c614492f572c5a2b9e03e22e039a614a6e20e5eec117bf9d0b11d8a"
+  },
+  "learning": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik leer Nederlands. Ik leer Engels. Ik leer lezen. Ik leer schrijven. Ik leer koken. Ik leer tekenen.",
+    "spoken": "Ik leer Nederlands Ik leer Engels Ik leer lezen Ik leer schrijven Ik leer koken Ik leer tekenen",
+    "sha256": "2484c23fb9e522a3006402e7eba845cd2398c2b9fa77fc9c92d2453b23c8b9ef"
+  },
+  "languages": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik spreek Chinees. Ik spreek Engels. Ik spreek Nederlands. Ik spreek Frans. Ik spreek Duits.",
+    "spoken": "Ik spreek Chinees Ik spreek Engels Ik spreek Nederlands Ik spreek Frans Ik spreek Duits",
+    "sha256": "d26264cc17a154332a6fefed77dac2d8ea907e5e11d93c1b73f77fbbeea76477"
+  },
+  "schoolItems": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik gebruik een boek. Ik gebruik een pen. Ik gebruik een potlood. Ik gebruik een schrift. Ik gebruik een laptop. Ik gebruik een koptelefoon.",
+    "spoken": "Ik gebruik een boek Ik gebruik een pen Ik gebruik een potlood Ik gebruik een schrift Ik gebruik een laptop Ik gebruik een koptelefoon",
+    "sha256": "ada864b0d73b966aec8db75fe33ecd986037c81b42e3747a0079f0bbf02d8254"
+  },
+  "hobbies": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik lees graag. Ik kook graag. Ik fiets graag. Ik zwem graag. Ik luister graag naar muziek. Ik kijk graag naar films.",
+    "spoken": "Ik lees graag Ik kook graag Ik fiets graag Ik zwem graag Ik luister graag naar muziek Ik kijk graag naar films",
+    "sha256": "09202d367550bc23b3f1f56d66a5e9654eb696cc0e9401e3341865c1389d182b"
+  },
+  "classroom": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik lees een boek. Ik schrijf een zin. Ik luister naar de docent. Ik praat Nederlands. Ik maak huiswerk.",
+    "spoken": "Ik lees een boek Ik schrijf een zin Ik luister naar de docent Ik praat Nederlands Ik maak huiswerk",
+    "sha256": "af4d9f48c1dead941445a003d1c4d14488eab406b107f2e8513747d2a83be1c4"
+  },
+  "listening": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik luister naar muziek. Ik luister naar popmuziek. Ik luister naar klassieke muziek. Ik luister naar de radio. Ik luister naar het nieuws.",
+    "spoken": "Ik luister naar muziek Ik luister naar popmuziek Ik luister naar klassieke muziek Ik luister naar de radio Ik luister naar het nieuws",
+    "sha256": "e0c019bccb49976fe84ea4c2b8c351ad7869af6d093edf0676a50b8e0ea27db1"
+  },
+  "opinions": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik vind dat leuk. Ik vind dat fijn. Ik vind dat makkelijk. Ik vind dat moeilijk. Ik vind dat saai.",
+    "spoken": "Ik vind dat leuk Ik vind dat fijn Ik vind dat makkelijk Ik vind dat moeilijk Ik vind dat saai",
+    "sha256": "8a2e896e181190ef14ec658fb72f9784047d8392dd39e2670762daff7aa8e77d"
+  },
+  "feelings": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik ben blij. Ik ben boos. Ik ben moe. Ik ben ziek. Ik ben bang.",
+    "spoken": "Ik ben blij Ik ben boos Ik ben moe Ik ben ziek Ik ben bang",
+    "sha256": "5a489c395064c98c7f9e132250cebb2738bc6745e92bb4db57e3e404747fa912"
+  },
+  "reasons": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Het is rustig. Het is dichtbij. Het is goedkoop. Dat is gezond. Ik heb dan tijd. Ik praat graag met mensen.",
+    "spoken": "Het is rustig Het is dichtbij Het is goedkoop Dat is gezond Ik heb dan tijd Ik praat graag met mensen",
+    "sha256": "5c149aee951fb2ce52294d4918eb656707db62ee10b67c0aa5568bb06bb1215f"
+  },
+  "weather": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Het is warm. Het is koud. Het is zonnig. Het is bewolkt. Het regent. Het waait.",
+    "spoken": "Het is warm Het is koud Het is zonnig Het is bewolkt Het regent Het waait",
+    "sha256": "17959b8c757a923ee8c8852833e0e8c8f64e5078640f3e19f1f1deceec89903d"
+  },
+  "seasons": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik houd van de lente. Ik houd van de zomer. Ik houd van de herfst. Ik houd van de winter.",
+    "spoken": "Ik houd van de lente Ik houd van de zomer Ik houd van de herfst Ik houd van de winter",
+    "sha256": "8d3c011619f09079240cf4e7a3c5fcfacd41374e1c2bda054fa60f0d480f32ef"
+  },
+  "homes": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik woon in een huis. Ik woon in een flat. Ik woon in een appartement. Ik woon in een stad. Ik woon in een dorp.",
+    "spoken": "Ik woon in een huis Ik woon in een flat Ik woon in een appartement Ik woon in een stad Ik woon in een dorp",
+    "sha256": "3d0f563626b86d1c0cf77322cd8ae00e0ef77874c0cc527b2f8d4bd0f79eb0b9"
+  },
+  "furniture": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik heb een bed. Ik heb een tafel. Ik heb een stoel. Ik heb een bank. Ik heb een kast.",
+    "spoken": "Ik heb een bed Ik heb een tafel Ik heb een stoel Ik heb een bank Ik heb een kast",
+    "sha256": "b809e04693d3da697d0e1c45e498d58e6803d7c41002b2ab9cd47bbb16ea4afa"
+  },
+  "rooms": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Dit is de keuken. Dit is de woonkamer. Dit is de slaapkamer. Dit is de badkamer. Dit is de wc. Dit is de tuin.",
+    "spoken": "Dit is de keuken Dit is de woonkamer Dit is de slaapkamer Dit is de badkamer Dit is de wc Dit is de tuin",
+    "sha256": "5d987221d033c5825292a6e9ef728d7a7598035375a78e0611823f7cdbd5d470"
+  },
+  "cityPlaces": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Er is een winkel. Er is een park. Er is een school. Er is een station. Er is een museum. Er is een bioscoop.",
+    "spoken": "Er is een winkel Er is een park Er is een school Er is een station Er is een museum Er is een bioscoop",
+    "sha256": "031b7f427b309f3a38aff98dae255f463666d7f6cf819bdccfd9ccd891b98b91"
+  },
+  "colors": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik houd van wit. Ik houd van blauw. Ik houd van groen. Ik houd van zwart. Ik houd van rood.",
+    "spoken": "Ik houd van wit Ik houd van blauw Ik houd van groen Ik houd van zwart Ik houd van rood",
+    "sha256": "6f050f87530e026cfcf861d6437a33c906d1cb5e43d089a84c7d2c935ee1c549"
+  },
+  "family": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Dit is mijn moeder. Dit is mijn vader. Dit is mijn broer. Dit is mijn zus. Dit is mijn partner. Dit is mijn kind.",
+    "spoken": "Dit is mijn moeder Dit is mijn vader Dit is mijn broer Dit is mijn zus Dit is mijn partner Dit is mijn kind",
+    "sha256": "017e58c4731b065ccb20250339457523c8272a7c6559fcb0da8db52bc49e6215"
+  },
+  "social": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Wij eten samen. Wij drinken koffie. Wij praten samen. Wij koken samen. Wij wandelen samen. Wij spelen een spel.",
+    "spoken": "Wij eten samen Wij drinken koffie Wij praten samen Wij koken samen Wij wandelen samen Wij spelen een spel",
+    "sha256": "bf3a5853ef73f162a401a701a8b3cdf57e224822139adb13e11a3c5ed0414177"
+  },
+  "animalLikes": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik houd niet van katten. Ik houd niet van honden. Ik houd niet van muizen. Ik houd niet van spinnen.",
+    "spoken": "Ik houd niet van katten Ik houd niet van honden Ik houd niet van muizen Ik houd niet van spinnen",
+    "sha256": "b34913f3d47be52b958a8dcd84eda05667e21ba013d31c1d57a49f6d8519bd53"
+  },
+  "pets": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik heb een kat. Ik heb een hond. Ik heb een vis. Ik heb een vogel. Ik heb een konijn.",
+    "spoken": "Ik heb een kat Ik heb een hond Ik heb een vis Ik heb een vogel Ik heb een konijn",
+    "sha256": "4154b7556cfcff7fa76e156721085b6db6d942ced931bc9a3dfe64809ba05891"
+  },
+  "food": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik eet brood. Ik eet rijst. Ik eet pasta. Ik eet salade. Ik eet soep. Ik eet groente.",
+    "spoken": "Ik eet brood Ik eet rijst Ik eet pasta Ik eet salade Ik eet soep Ik eet groente",
+    "sha256": "4ea79749be82f0ecb98b42ce302d7ecafaa24a07ab1cb97c1e47171c5d17e9e9"
+  },
+  "fruit": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik eet een appel. Ik eet een banaan. Ik eet een peer. Ik eet een sinaasappel. Ik eet druiven. Ik eet aardbeien.",
+    "spoken": "Ik eet een appel Ik eet een banaan Ik eet een peer Ik eet een sinaasappel Ik eet druiven Ik eet aardbeien",
+    "sha256": "1f7041a6980bb8b180353b920f5d4790fe4ac214185448cf45e4234563534716"
+  },
+  "mealtimes": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik eet om acht uur. Ik eet om twaalf uur. Ik eet om zes uur. Ik eet om zeven uur.",
+    "spoken": "Ik eet om acht uur Ik eet om twaalf uur Ik eet om zes uur Ik eet om zeven uur",
+    "sha256": "c06c546e53ae02d61823086767c8b77304eefade20e3a130d9efe2e95291f202"
+  },
+  "drinks": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik drink water. Ik drink thee. Ik drink koffie. Ik drink melk. Ik drink sap. Ik drink bier.",
+    "spoken": "Ik drink water Ik drink thee Ik drink koffie Ik drink melk Ik drink sap Ik drink bier",
+    "sha256": "647833cafe1e4f0bf1186af92b826691143435295e67009b00a62cf6b071e6ab"
+  },
+  "jobs": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik ben leraar. Ik ben verkoper. Ik ben kapper. Ik ben schoonmaker. Ik ben kok. Ik ben dierenarts.",
+    "spoken": "Ik ben leraar Ik ben verkoper Ik ben kapper Ik ben schoonmaker Ik ben kok Ik ben dierenarts",
+    "sha256": "070642ee32f64730ba395cd7787c3cdb6cca57e48f789b1ce1a824baa2e69605"
+  },
+  "cooking": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik kook rijst. Ik kook soep. Ik kook pasta. Ik kook groente. Ik kook aardappelen.",
+    "spoken": "Ik kook rijst Ik kook soep Ik kook pasta Ik kook groente Ik kook aardappelen",
+    "sha256": "43fc104881b0de8bfb22b26c017869e05751fa79bf08b8e04ca8ef13e6f4195d"
+  },
+  "shopping": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik koop brood. Ik koop fruit. Ik koop kleren. Ik koop boeken. Ik koop schoenen. Ik koop bloemen.",
+    "spoken": "Ik koop brood Ik koop fruit Ik koop kleren Ik koop boeken Ik koop schoenen Ik koop bloemen",
+    "sha256": "efb63debc841601f9e382931678210a7841fb8d112f15e5d4482a16744ae9b11"
+  },
+  "workPlaces": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik werk in een winkel. Ik werk op school. Ik werk in een restaurant. Ik werk in een ziekenhuis. Ik werk op kantoor. Ik werk thuis.",
+    "spoken": "Ik werk in een winkel Ik werk op school Ik werk in een restaurant Ik werk in een ziekenhuis Ik werk op kantoor Ik werk thuis",
+    "sha256": "6668f00e92232e0f95252d42663e4d09304a91cfe9db07b755fc3c6ab7920a9e"
+  },
+  "shops": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik koop dit in de supermarkt. Ik koop dit in de winkel. Ik koop dit op de markt. Ik koop dit online. Ik koop dit bij Albert Heijn.",
+    "spoken": "Ik koop dit in de supermarkt Ik koop dit in de winkel Ik koop dit op de markt Ik koop dit online Ik koop dit bij Albert Heijn",
+    "sha256": "43121fec63fe89bc787b9e9cf54dd22948f3517ceac2d3ec946bd63748f481b0"
+  },
+  "money": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Het kost vijf euro. Het kost tien euro. Het kost twintig euro. Het is duur. Het is goedkoop.",
+    "spoken": "Het kost vijf euro Het kost tien euro Het kost twintig euro Het is duur Het is goedkoop",
+    "sha256": "4fe9a10640948fd4382fe03066a8c4f95702d8daec1ab5d026f77ce411a53dec"
+  },
+  "devices": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik gebruik een telefoon. Ik gebruik een laptop. Ik gebruik een computer. Ik gebruik een tablet. Ik gebruik een koptelefoon.",
+    "spoken": "Ik gebruik een telefoon Ik gebruik een laptop Ik gebruik een computer Ik gebruik een tablet Ik gebruik een koptelefoon",
+    "sha256": "16d27984807bbd9ebb4663ee40523f8c18ef3c5f38f934f440aca9b267a3f6be"
+  },
+  "digital": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik lees mijn e-mails. Ik schrijf een e-mail. Ik bel mijn familie. Ik kijk een film. Ik koop iets online.",
+    "spoken": "Ik lees mijn e-mails Ik schrijf een e-mail Ik bel mijn familie Ik kijk een film Ik koop iets online",
+    "sha256": "95391045aaa58f730b054761d76a6930319311887a92c05e819d869912717347"
+  },
+  "sports": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik fiets. Ik zwem. Ik loop hard. Ik doe yoga. Ik speel voetbal. Ik wandel.",
+    "spoken": "Ik fiets Ik zwem Ik loop hard Ik doe yoga Ik speel voetbal Ik wandel",
+    "sha256": "51a85900293ce4a710135385beb461e2b3549f0d6a7eb32db428ad773dcc99c8"
+  },
+  "pain": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Mijn hoofd doet pijn. Mijn hand doet pijn. Mijn knie doet pijn. Mijn rug doet pijn. Mijn buik doet pijn. Mijn kies doet pijn.",
+    "spoken": "Mijn hoofd doet pijn Mijn hand doet pijn Mijn knie doet pijn Mijn rug doet pijn Mijn buik doet pijn Mijn kies doet pijn",
+    "sha256": "a297c8e9387dc511185e55c300ce8ab7195d0519a3d203b01d41c550b36abf66"
+  },
+  "cleaning": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik maak de vloer schoon. Ik maak de wc schoon. Ik maak de ramen schoon. Ik maak de keuken schoon. Ik maak de tafel schoon.",
+    "spoken": "Ik maak de vloer schoon Ik maak de wc schoon Ik maak de ramen schoon Ik maak de keuken schoon Ik maak de tafel schoon",
+    "sha256": "fbf996867f4e7aac2a9af6fde7b089c9b2021ff6d3b62b79c30057d2b22b1577"
+  },
+  "healthy": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik drink water. Ik eet fruit. Ik sport. Ik slaap goed. Ik wandel.",
+    "spoken": "Ik drink water Ik eet fruit Ik sport Ik slaap goed Ik wandel",
+    "sha256": "ca96c895b05df90354072a8a56917b45c18695145e38827c20d00a16dc1ee034"
+  },
+  "washing": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik was mijn handen. Ik was mijn haar. Ik was mijn gezicht. Ik maak mijn tanden schoon. Ik droog mijn handen af.",
+    "spoken": "Ik was mijn handen Ik was mijn haar Ik was mijn gezicht Ik maak mijn tanden schoon Ik droog mijn handen af",
+    "sha256": "652cc4dfb17a13d27fa1f947d7fa47f57a47668bde7c104bafbddf9e73a17580"
+  },
+  "clothes": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik draag een jas. Ik draag een trui. Ik draag een broek. Ik draag een shirt. Ik draag schoenen. Ik draag een jurk.",
+    "spoken": "Ik draag een jas Ik draag een trui Ik draag een broek Ik draag een shirt Ik draag schoenen Ik draag een jurk",
+    "sha256": "8221f3317fd06579c53695d679d2266efb4737a708304522a0c47d87d67a54f1"
+  },
+  "bags": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Dit is de tas. Dit is de koffer. Dit is de rugzak. Dit is het tasje. Dit is de doos.",
+    "spoken": "Dit is de tas Dit is de koffer Dit is de rugzak Dit is het tasje Dit is de doos",
+    "sha256": "839f4eb333c0a9e3a524ffac5828eaef2f95a555d9152a2e52f6cd6d24fe1804"
+  },
+  "documents": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik heb een diploma. Ik heb een rijbewijs. Ik heb een paspoort. Ik heb een kaartje. Ik heb een ticket.",
+    "spoken": "Ik heb een diploma Ik heb een rijbewijs Ik heb een paspoort Ik heb een kaartje Ik heb een ticket",
+    "sha256": "24fe10918c828c9f245bc70a8211530ce0b4bd1146fb9cf3bbc700af49c8c56d"
+  },
+  "celebrations": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik vier mijn verjaardag. Ik vier Koningsdag. Ik vier Kerstmis. Ik vier Sinterklaas.",
+    "spoken": "Ik vier mijn verjaardag Ik vier Koningsdag Ik vier Kerstmis Ik vier Sinterklaas",
+    "sha256": "b2cc4ac7a5b536644a29bd735c854fcc9205b45d94eff6d3e020c054058a8853"
+  },
+  "gifts": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik krijg graag bloemen. Ik krijg graag boeken. Ik krijg graag chocolade. Ik krijg graag een kaart. Ik krijg graag een cadeau.",
+    "spoken": "Ik krijg graag bloemen Ik krijg graag boeken Ik krijg graag chocolade Ik krijg graag een kaart Ik krijg graag een cadeau",
+    "sha256": "d64654849759cc13d297ef114999050399e731bfcc7382dc6d53509728337dee"
+  },
+  "arts": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik teken. Ik schilder. Ik maak muziek. Ik dans. Ik zing.",
+    "spoken": "Ik teken Ik schilder Ik maak muziek Ik dans Ik zing",
+    "sha256": "0bc8582d0057d13d3c598742f1cc7c7cc0b3e910530e934271cc4b9545662d4b"
+  },
+  "future": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik wil Nederlands leren. Ik wil naar huis. Ik wil op vakantie. Ik wil werken. Ik wil mensen leren kennen.",
+    "spoken": "Ik wil Nederlands leren Ik wil naar huis Ik wil op vakantie Ik wil werken Ik wil mensen leren kennen",
+    "sha256": "8619c51d99fc4bb4c7bc4378fcd0eb08f5ae04bbda4f489a8e55849ffe700ce6"
+  },
+  "problems": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "De auto is kapot. De computer is kapot. De telefoon is kapot. Het kopje is kapot. De fiets is kapot.",
+    "spoken": "De auto is kapot De computer is kapot De telefoon is kapot Het kopje is kapot De fiets is kapot",
+    "sha256": "687d7bab75ca81b4e4f6d6ec850e68b0b7e024158769a3d4b947e72bfd4132c7"
+  },
+  "help": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik kan mijn baas bellen. Ik kan de winkel bellen. Ik kan de huisarts bellen. Ik kan de tandarts bellen.",
+    "spoken": "Ik kan mijn baas bellen Ik kan de winkel bellen Ik kan de huisarts bellen Ik kan de tandarts bellen",
+    "sha256": "5ee3e2abdb0edd300bf519acc6ad257789be37253c5c01125e8850ee63bd716a"
+  },
+  "carWork": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik kijk naar de banden. Ik kijk naar de olie. Ik maak de auto schoon. Ik bel de garage.",
+    "spoken": "Ik kijk naar de banden Ik kijk naar de olie Ik maak de auto schoon Ik bel de garage",
+    "sha256": "9fa67c50b9962fcf99d792228ce9f6f2a732c024bb9954ad6ba2d3839aad490c"
+  },
+  "service": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik help de mensen. Ik geef informatie. Ik geef eten. Ik geef drinken. Ik kijk naar de kaartjes.",
+    "spoken": "Ik help de mensen Ik geef informatie Ik geef eten Ik geef drinken Ik kijk naar de kaartjes",
+    "sha256": "b96e965b6cb987b4e4e93144c9dcfc310f7f0e24f9d04adb028327003999863f"
+  },
+  "routine": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik sta op. Ik eet. Ik ga naar mijn werk. Ik kom thuis. Ik kook. Ik slaap.",
+    "spoken": "Ik sta op Ik eet Ik ga naar mijn werk Ik kom thuis Ik kook Ik slaap",
+    "sha256": "852362fd598f2253314f507d9eb44060f4c29763a13bcb2b187748e55b061e5e"
+  },
+  "netMoney": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hij scant de boodschappen. Ik pin. Ik betaal met mijn pinpas. Ik betaal contant. Ik krijg een bon.",
+    "spoken": "Hij scant de boodschappen Ik pin Ik betaal met mijn pinpas Ik betaal contant Ik krijg een bon",
+    "sha256": "f19bde22c9867421802b03ded4200330568161354701e57dd3cfeac21610dfbf"
+  },
+  "netHousework": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hij maakt zijn kamer schoon. Ik gooi de vuilniszak weg. Zij doet de was in de wasmachine. Zij hangt de kleren op.",
+    "spoken": "Hij maakt zijn kamer schoon Ik gooi de vuilniszak weg Zij doet de was in de wasmachine Zij hangt de kleren op",
+    "sha256": "6a2149a49ba180fc9308de7042a8a199649b9a4b4d2ddff7ef5ddd54ea43abaa"
+  },
+  "netWaiting": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij wacht op de bus. Zij wacht op de trein. Zij wacht op de dokter. Hij koopt een kaartje bij de automaat.",
+    "spoken": "Zij wacht op de bus Zij wacht op de trein Zij wacht op de dokter Hij koopt een kaartje bij de automaat",
+    "sha256": "e1d9da5000654e291934563e1ce08a58da95b38ff2a608e5b580adeb7643d9e0"
+  },
+  "netMoving": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij verhuizen. Hij draagt een doos. Hij tilt een doos op. Ik ben verhuisd.",
+    "spoken": "Zij verhuizen Hij draagt een doos Hij tilt een doos op Ik ben verhuisd",
+    "sha256": "18854186c625f50dbe1fb2badcf4c006c9f439bdff7f375439f3fed312714892"
+  },
+  "netWork": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hij zoekt werk. Hij schrijft zijn cv. Hij heeft een gesprek. Hij geeft de man een hand.",
+    "spoken": "Hij zoekt werk Hij schrijft zijn cv Hij heeft een gesprek Hij geeft de man een hand",
+    "sha256": "ff51ba7849fdf4619f6f4986f5f8d01fbb4014810c375a4b9bdf4cc4c86813d1"
+  },
+  "netLibrary": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij kiest een boek. Zij leent een boek. Zij leest een boek. Zij brengt het boek terug.",
+    "spoken": "Zij kiest een boek Zij leent een boek Zij leest een boek Zij brengt het boek terug",
+    "sha256": "ab39fd95cf8238bf2c9814dd1345807c3f1e32562f9829e2dfa4c7b9a1b38ad5"
+  },
+  "netHealth": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik haal medicijnen bij de apotheek. Ik ga naar de huisarts. Ik ben ziek. Ik neem mijn medicijnen.",
+    "spoken": "Ik haal medicijnen bij de apotheek Ik ga naar de huisarts Ik ben ziek Ik neem mijn medicijnen",
+    "sha256": "55ae9db85a5dfb2a63add60adfca9109c218ef29e6c0d13d5137d1ee75bcd461"
+  },
+  "simpleActions": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij parkeert haar fiets. Zij parkeert de auto. Hij maakt zijn kamer schoon. Zij maakt haar tanden schoon. Zij doet haar jas aan. Hij doet de lamp aan. Hij doet zijn schoenen uit. Zij doet de tv uit. Hij gooit oude e-mails weg. Ik gooi de vuilniszak weg. Zij hangt de kleren op. Hij pompt zijn band op. Zij droogt haar handen af. Ik spreek met vrienden af. We gaan samen uit. Hij staat om zeven uur op. Hij gaat zijn kamer schoonmaken. Zij gaat haar jas aandoen. Hij moet zijn kamer schoonmaken.",
+    "spoken": "Zij parkeert haar fiets Zij parkeert de auto Hij maakt zijn kamer schoon Zij maakt haar tanden schoon Zij doet haar jas aan Hij doet de lamp aan Hij doet zijn schoenen uit Zij doet de tv uit Hij gooit oude e-mails weg Ik gooi de vuilniszak weg Zij hangt de kleren op Hij pompt zijn band op Zij droogt haar handen af Ik spreek met vrienden af We gaan samen uit Hij staat om zeven uur op Hij gaat zijn kamer schoonmaken Zij gaat haar jas aandoen Hij moet zijn kamer schoonmaken",
+    "sha256": "1bb64db2088e88d3deb4fd44df1c6d804a6675f0ec554de94fdfee69e3eebdba"
+  }
+}

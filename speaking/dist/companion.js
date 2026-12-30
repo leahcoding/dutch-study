@@ -1,10 +1,9 @@
 (() => {
   const $ = id => document.getElementById(id);
   const learning = window.DutchCoach;
-  const adventure = window.DutchAdventure;
   const practice = window.DutchPractice;
   const cards = practice.cards;
-  const storageKey = 'dutch-laifu-magic-coach-v1';
+  const storageKey = 'dutch-cat-coach-v1';
   let state;
   let storageAvailable = true;
   try { state = learning.hydrate(JSON.parse(localStorage.getItem(storageKey) || 'null')); }
@@ -61,8 +60,7 @@
       ? `接着陪我练 · 第 ${session.index + 1} 题 →` : '陪我练 3 题 →';
     $('coach-start').hidden = active || !$('coach-break').hidden;
     $('cat-moods').hidden = active || !$('coach-break').hidden;
-    if (storageAvailable) $('coach-storage').textContent = '魔法版的进度保存在当前浏览器，与原网页分开记录。';
-    window.DutchMap?.render();
+    if (storageAvailable) $('coach-storage').textContent = '练习记录保存在当前浏览器；换设备不会自动同步。';
   }
   function currentSessionCard() {
     return cards.find(card => card.audioId === state.session?.ids[state.session.index]);
@@ -81,27 +79,10 @@
     $('coach-pause').hidden = false;
     $('coach-local-message').hidden = false;
     $('coach-break').hidden = true;
-    const place = adventure.findPlace(state.session.placeId);
-    $('practice-panel').setAttribute('data-place', place?.id || '');
-    $('adventure-map').hidden = !!place;
-    $('scene-welcome').hidden = !place;
-    $('coach-map-back').hidden = !place;
-    $('fish-feedback').hidden = true;
-    if (place) {
-      $('scene-icon').textContent = place.icon;
-      $('scene-name').textContent = `${place.icon} ${place.name} · 来福陪您`;
-      $('scene-greeting').textContent = `大太太，${place.hello}`;
-    }
     $('library-options').open = false;
     $('coach-guidance').hidden = false;
     $('coach-round-label').hidden = false;
-    const completedIds = new Set(state.session.ids.slice(0, state.session.index));
-    const uniqueCount = new Set(state.session.ids).size;
-    $('coach-round-label').textContent = place
-      ? completedIds.has(card.audioId)
-        ? `${place.name} · 复习中（已练 ${completedIds.size} / ${uniqueCount} 题）`
-        : `${place.name} · 第 ${completedIds.size + 1} / ${uniqueCount} 题`
-      : state.session.mock
+    $('coach-round-label').textContent = state.session.mock
       ? `整套练习 · ${state.session.index + 1} / ${state.session.ids.length}`
       : `这一小轮 · ${state.session.index % 3 + 1} / ${Math.min(3, state.session.ids.length - Math.floor(state.session.index / 3) * 3)}`;
     $('coach-rating').hidden = true;
@@ -113,7 +94,7 @@
     $('coach-hint').textContent = '扶我一把';
     $('reveal-answer').hidden = true;
     $('speaking-previous').parentElement.hidden = true;
-    say(place ? `大太太，咱们到${place.name}啦。` : '喵，就眼前这一道。', place ? '先听问题，再说一句。奴婢在旁边，有需要就点“扶我一把”。' : '先听，再试着说。卡住就叫来福，咱们一起拆。');
+    say('喵，就眼前这一道。', '先听，再试着说。卡住就叫来福，咱们一起拆。');
     home();
     if (play) practice.playQuestion();
     $('practice-panel').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -176,11 +157,9 @@
     $('practice-panel').hidden = true;
     $('coach-break').hidden = false;
     const s = learning.summary(cards, state, date);
-    const place = adventure.findPlace(state.session?.placeId);
-    $('coach-break-title').textContent = place && done ? `${place.name}的题都练过一遍啦。🐾` : state.session?.mock && done ? '一整套，练完了。🐾' : '这一小轮，收好啦。🐾';
+    $('coach-break-title').textContent = state.session?.mock && done ? '一整套，练完了。🐾' : '这一小轮，收好啦。🐾';
     $('coach-break-message').textContent = `今天已经练过 ${s.practiced} 道不同的题，其中 ${s.independent} 道自评能独立说出。需要提示的题也记下了，后面接着陪您练。`;
-    $('coach-map-break').hidden = !place || done;
-    $('coach-continue').textContent = place ? (done ? '回到地图逛逛' : '继续这里的冒险') : (done ? '继续安排下一小轮' : '再陪我练 3 题');
+    $('coach-continue').textContent = done ? '继续安排下一小轮' : '再陪我练 3 题';
     say('刚才那些开口，都算数。', '现在可以喝口水、歇一下。想继续，奴婢再递三题。');
     home();
     save();
@@ -194,24 +173,16 @@
     const session = state.session;
     const id = session.ids[session.index];
     const actual = learning.record(state, id, rating, date, helped);
-    const isAdventure = !!adventure.findPlace(session.placeId);
-    const fishEarned = isAdventure && adventure.award(state, id, date);
+    practice.markForReview(id, actual !== 'good');
     if (actual === 'again' && !session.mock && session.ids.length < 64 && !session.ids.slice(session.index + 1).includes(id)) {
       session.ids.splice(Math.min(session.index + 3, session.ids.length), 0, id);
     }
     session.index++;
     save();
     const done = session.index >= session.ids.length;
-    if (done || (!isAdventure && !session.mock && session.index % 3 === 0)) {
-      finishRound(done);
-      if (isAdventure) $('coach-break-message').textContent += fishEarned ? ' 🐟 刚才那题的小鱼干收好啦！' : ' 🐟 这题今天的小鱼干已经领过啦。';
-    }
+    if (done || (!session.mock && session.index % 3 === 0)) finishRound(done);
     else {
-      showCurrent(isAdventure);
-      if (isAdventure) {
-        $('fish-feedback').textContent = fishEarned ? '🐟 +1 小鱼干！您刚才的尝试，来福收好啦。' : '🐟 这道咒语今天的小鱼干已经领过啦，再练一次也很棒。';
-        $('fish-feedback').hidden = false;
-      }
+      showCurrent(false);
       if (actual === 'good') say('这题，您自己说出来了。', '奴婢记下了。隔天咱们再看看能不能自己答出来，现在来下一题。');
       else if (actual === 'help') say('借着提示，也往前走了一步。', '这题明天再见。眼前先换一道，慢慢把能说的句子攒起来。');
       else say('这题先交给奴婢记着。', '待会儿再回来试。先换一道，不必在一题上耗光力气。');
@@ -222,10 +193,9 @@
     practice.stop();
     $('practice-panel').hidden = true;
     $('coach-break').hidden = true;
-    $('adventure-map').hidden = false;
     home();
-    say('歇一会儿，位置给您留着。', '再点同一个地点，奴婢就从这里接着陪您。');
-    $('adventure-map').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    say('歇一会儿，位置给您留着。', '回来点“接着陪我练”，从刚才那一步继续。');
+    $('cat-title').scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
   function manual() {
     active = false;
@@ -233,9 +203,6 @@
     $('coach-guidance').hidden = true;
     $('coach-round-label').hidden = true;
     $('coach-pause').hidden = true;
-    $('coach-map-back').hidden = true;
-    $('scene-welcome').hidden = true;
-    $('fish-feedback').hidden = true;
     $('coach-local-message').hidden = true;
     $('practice-panel').classList.toggle('is-guided', false);
     $('reveal-answer').hidden = false;
@@ -243,32 +210,9 @@
     home();
   }
   $('coach-start').addEventListener('click', () => start());
-  function backToMap() {
-    rest();
-    $('adventure-map').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    say('大太太，咱们回到魔法地图啦。', '想去哪儿冒险都行，来福陪着您。');
-  }
-  function enterPlace(placeId) {
-    syncDate();
-    const place = adventure.findPlace(placeId);
-    if (!place) return;
-    const old = state.session;
-    if (!(old && old.date === date && old.placeId === placeId && old.index < old.ids.length)) {
-      const ids = adventure.queue(cards, state, placeId, date);
-      if (!ids.length) { say('这个地方暂时没有题。', '咱们先逛逛别处吧。'); return; }
-      state.session = { date, ids, index: 0, mock: false, placeId };
-    }
-    save();
-    showCurrent(true);
-  }
-  $('coach-continue').addEventListener('click', () => {
-    if (state.session?.placeId && state.session.index >= state.session.ids.length) backToMap();
-    else start();
-  });
+  $('coach-continue').addEventListener('click', () => start());
   $('coach-rest').addEventListener('click', rest);
   $('coach-pause').addEventListener('click', rest);
-  $('coach-map-back').addEventListener('click', backToMap);
-  $('coach-map-break').addEventListener('click', backToMap);
   $('coach-mock').addEventListener('click', () => start(true));
   $('coach-library').addEventListener('click', () => {
     manual();
@@ -276,7 +220,7 @@
     $('coach-break').hidden = true;
     $('library-options').open = true;
     $('practice-panel').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    say('这回您挑，来福陪着。', '自由翻卡时不记自评进度；想让来福挑题，点上面的陪练按钮。');
+    say('这回您挑，来福陪着。', '不会的题可以加入再学池；想让来福挑题，点上面的陪练按钮。');
   });
   $('coach-said').addEventListener('click', () => {
     if (!active) return;
@@ -310,7 +254,7 @@
     $('coach-start').textContent = '先试一句就好 →';
   });
   $('mood-ready').addEventListener('click', () => start());
-  window.DutchCompanion = { onHelp, onManualNavigation: manual, isActive: () => active, enterPlace, getState: () => state };
+  window.DutchCompanion = { onHelp, onManualNavigation: manual, isActive: () => active };
   document.addEventListener('visibilitychange', () => { syncDate(); home(); });
   if (state.days[date]?.attempts) {
     say('回来啦，大太太。', '今天开过的口，奴婢都记着。点一下，接着刚才那一步走。');

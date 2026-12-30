@@ -1,0 +1,856 @@
+{
+  "retrievedAt": "2026-11-07",
+  "method": "PDF question text extracted from original documents; video questions transcribed from original audio and checked against on-screen text where present. Chinese translations are study aids.",
+  "pdfs": [
+    {
+      "sourceUrl": "https://www.adappel.nl/_files/ugd/be6a50_0ec7efd4ced0414dadee6d37fc315648.pdf",
+      "questions": [
+        {
+          "question": "Ik ga drie keer per jaar op vakantie. Hoe vaak gaat u op vakantie en waar gaat u dan naar toe?",
+          "questionZh": "我一年去度假三次。您多久去度假一次，去哪里？"
+        },
+        {
+          "question": "Ik spreek 4 talen en mijn moedertaal is Nederlands. Welke talen spreekt u en wat is uw moedertaal?",
+          "questionZh": "我会说四种语言，母语是荷兰语。您会说哪些语言，母语是什么？"
+        },
+        {
+          "question": "Ik heb twee zussen en veel neven en nichten. Wat kunt u vertellen over uw familie?",
+          "questionZh": "我有两个姐妹，还有很多堂表兄弟姐妹。您能介绍一下自己的家人吗？"
+        },
+        {
+          "question": "Mijn dag begint altijd om 6 uur in de ochtend. Hoe laat begint uw dag en wat doet u dan het eerst?",
+          "questionZh": "我的一天总是早上六点开始。您的一天几点开始，首先做什么？"
+        },
+        {
+          "question": "Ik woon in een rijtjeshuis in Heemstede. Waar woont u en hoe is uw contact met de buren?",
+          "questionZh": "我住在海姆斯泰德的一栋联排房屋里。您住在哪里，和邻居的关系怎么样？"
+        },
+        {
+          "question": "Ik doe allerlei dingen om gezond te blijven. Wat doet u allemaal om gezond te blijven?",
+          "questionZh": "我做各种事情来保持健康。您做些什么来保持健康？"
+        },
+        {
+          "question": "Ik doe mijn boodschappen bijna altijd op de fiets. Hoe doet u uw boodschappen?",
+          "questionZh": "我几乎总是骑自行车买日用品。您怎么买日用品？"
+        },
+        {
+          "question": "Ik houd van autorijden. Houdt u ook van autorijden? Vertel ook waarom u wel of niet van autorijden houdt.",
+          "questionZh": "我喜欢开车。您也喜欢开车吗？也请说明为什么喜欢或不喜欢。"
+        },
+        {
+          "question": "Ik luister elke dag naar het nieuws op de radio. Hoe vaak luistert u naar de radio? En naar wat voor soort programma’s luistert u het liefst?",
+          "questionZh": "我每天听收音机里的新闻。您多久听一次收音机？最喜欢听什么类型的节目？"
+        },
+        {
+          "question": "Ik ga graag naar een feestje in het weekend. Wat doet u het liefst in het weekend? En vertel ook waarom u dat leuk vindt.",
+          "questionZh": "我周末喜欢去参加聚会。您周末最喜欢做什么？也请说说为什么喜欢。"
+        },
+        {
+          "question": "Ik ontvang graag vrienden op bezoek. Ontvangt u wel eens vrienden bij u thuis op bezoek? En wat doet u dan met uw vrienden?",
+          "questionZh": "我喜欢招待朋友来访。您有时会接待朋友来家里做客吗？您和朋友们会一起做什么？"
+        },
+        {
+          "question": "Ik vind de winter een heerlijk seizoen. Welk seizoen vindt u het prettigst? En vertel ook waarom.",
+          "questionZh": "我觉得冬天是个很棒的季节。您最喜欢哪个季节？也请说明原因。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.adappel.nl/_files/ugd/be6a50_5328d29a8e304efa872a50b1137576f3.pdf",
+      "questions": [
+        {
+          "question": "Ik heb mijn huis modern ingericht. Hoe heeft u uw huis ingericht? Vertel ook waarom u dat zo heeft gedaan.",
+          "questionZh": "我把家布置成了现代风格。您的家是什么风格？也请说说为什么这样布置。"
+        },
+        {
+          "question": "Ik wil later in Singapore gaan wonen, dat is mijn ideale stad. Wat is uw ideale plaats? En vertel ook waarom.",
+          "questionZh": "我以后想住在新加坡，那是我理想中的城市。您理想中的地方是哪里？也请说明原因。"
+        },
+        {
+          "question": "Ik ben wel eens boos. Bent u ook wel eens boos? In welke situaties bent u boos?",
+          "questionZh": "我有时会生气。您也有时会生气吗？在什么情况下会生气？"
+        },
+        {
+          "question": "Ik eet elke dag muesli en fruit bij mijn ontbijt. En ik drink ook thee. Wat neemt u bij uw ontbijt?",
+          "questionZh": "我每天早餐吃麦片和水果，也喝茶。您早餐吃喝什么？"
+        },
+        {
+          "question": "Amsterdam is de hoofdstad van Nederland. In Amsterdam zijn grachten en veel oude huizen. Er zijn ook veel musea in Amsterdam. Wat kunt u vertellen over de hoofdstad van uw eigen land?",
+          "questionZh": "阿姆斯特丹是荷兰的首都。那里有运河和许多老房子，也有很多博物馆。您能介绍一下自己国家的首都吗？"
+        },
+        {
+          "question": "Sommige mensen hebben een vakantiehuis. Waar zou u een vakantiehuis willen hebben? En vertel ook waarom juist daar.",
+          "questionZh": "有些人拥有度假屋。您想在哪里有一间度假屋？也请说说为什么选那里。"
+        },
+        {
+          "question": "Veel Nederlanders hebben 1 of meer huisdieren. Hebt u ook huisdieren? Vertel ook waarom u wel of geen huisdieren heeft.",
+          "questionZh": "很多荷兰人养一只或多只宠物。您也养宠物吗？也请说明为什么养或不养。"
+        },
+        {
+          "question": "Als ik op vakantie ga, slaap ik het liefst in een luxe 5-sterren hotel ergens in een warm land aan de zee. Waarheen gaat u het liefst op vakantie? En vertel ook waarom u dat leuk vindt.",
+          "questionZh": "我度假时最喜欢住在温暖国家海边的豪华五星级酒店。您最喜欢去哪里度假？也请说说为什么喜欢。"
+        },
+        {
+          "question": "Gaat u wel eens op reis naar een mooie stad? Welke stad vindt u het mooist en hoe gaat u naar die stad?",
+          "questionZh": "您有时会去美丽的城市旅行吗？您觉得哪座城市最美，怎么去那里？"
+        },
+        {
+          "question": "Ik vier mijn verjaardag het liefst met vrienden en familie. Wat doet u op uw verjaardag?",
+          "questionZh": "我最喜欢和朋友、家人一起庆祝生日。您过生日时做什么？"
+        },
+        {
+          "question": "Ik gebruik mijn telefoon heel vaak. Waarvoor gebruikt u uw telefoon?",
+          "questionZh": "我经常使用手机。您用手机做什么？"
+        },
+        {
+          "question": "In Nederland regent het heel vaak. Wat vindt u daarvan? En hoe vaak regent het in het land waar u geboren bent?",
+          "questionZh": "荷兰经常下雨。您对此有什么看法？您出生的国家多久下雨一次？"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.adappel.nl/_files/ugd/be6a50_9ca388d735d64458a5f52596f107b3d0.pdf",
+      "questions": [
+        {
+          "question": "Ik vind het leuk om een cadeautje te krijgen. Vindt u het leuk om cadeautjes te krijgen? Vertel ook wat u het leukst vindt om te krijgen.",
+          "questionZh": "我喜欢收到礼物。您喜欢收到礼物吗？也请说说最喜欢收到什么。"
+        },
+        {
+          "question": "Ik woon in Rotterdam. In welke stad woont u nu? En sinds wanneer woont u daar?",
+          "questionZh": "我住在鹿特丹。您现在住在哪座城市？从什么时候开始住在那里？"
+        },
+        {
+          "question": "Mijn hobby is boeken lezen. Wat doet u het liefst in uw vrije tijd?",
+          "questionZh": "我的爱好是读书。您空闲时最喜欢做什么？"
+        },
+        {
+          "question": "Ik vind Chinees een heel moeilijke taal. Vindt u Nederlands een moeilijke taal? En hoe lang leert u al Nederlands?",
+          "questionZh": "我觉得中文非常难。您觉得荷兰语难吗？已经学了多久？"
+        },
+        {
+          "question": "Mijn kinderen gaan naar de basisschool. Wat weet u van de Nederlandse basisschool?",
+          "questionZh": "我的孩子们上小学。您了解荷兰的小学什么？"
+        },
+        {
+          "question": "Ik ben leraar Nederlands. Wat is uw beroep en hoe lang bent u dat al?",
+          "questionZh": "我是一名荷兰语老师。您的职业是什么？做这个职业已经多久了？"
+        },
+        {
+          "question": "Ik houd van mooie kleren en ik geef veel geld uit aan kleding. Waar geeft u het meeste geld aan uit?",
+          "questionZh": "我喜欢漂亮的衣服，也在衣服上花很多钱。您花钱最多的是哪方面？"
+        },
+        {
+          "question": "Ik houd van het strand. Andere mensen houden van bergen of bossen. Weer andere mensen houden van het leven in de grote stad. Wat vindt u het leukst? En vertel ook waarom!",
+          "questionZh": "我喜欢海滩。有些人喜欢山或森林，还有些人喜欢大城市的生活。您最喜欢什么？也请说明原因。"
+        },
+        {
+          "question": "In welk land zou u het liefst willen wonen? En vertel ook waarom.",
+          "questionZh": "您最想住在哪个国家？也请说明原因。"
+        },
+        {
+          "question": "Ik koop wel eens tweedehands spullen. Doet u dat ook wel eens? En wat koopt u dan?",
+          "questionZh": "我有时买二手物品。您有时也买吗？会买什么？"
+        },
+        {
+          "question": "Ik kook graag. Ik vind het leuk om speciale gerechten te maken. Kookt u ook graag? En wat maakt u dan voor eten?",
+          "questionZh": "我喜欢做饭，喜欢做特别的菜。您也喜欢做饭吗？会做什么食物？"
+        },
+        {
+          "question": "Ik ga elke ochtend 5 kilometer rennen. Wat vindt u van mensen die elke dag sporten? En doet u zelf ook aan sport?",
+          "questionZh": "我每天早上跑五公里。您怎么看每天运动的人？您自己也运动吗？"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.adappel.nl/_files/ugd/be6a50_b349aecae367449a94f920fd97d7febf.pdf",
+      "questions": [
+        {
+          "question": "Reist u vaak met de bus? Vertel ook waarom.",
+          "questionZh": "您经常乘公交车吗？也请说明原因。"
+        },
+        {
+          "question": "Wat vindt u een leuk programma op tv? Vertel ook welk programma u niet leuk vindt.",
+          "questionZh": "您喜欢什么电视节目？也请说说不喜欢哪个节目。"
+        },
+        {
+          "question": "Wat voor fruit eet u graag? Vertel ook hoe vaak u fruit eet.",
+          "questionZh": "您喜欢吃什么水果？也请说说多久吃一次水果。"
+        },
+        {
+          "question": "In Nederland regent het vaak. Wat vindt u daarvan? Vertel ook hoe het weer is in uw eigen land.",
+          "questionZh": "荷兰经常下雨。您对此怎么看？也请介绍自己国家的天气。"
+        },
+        {
+          "question": "Hoe vaak gebruikt u uw telefoon? Vertel ook waarvoor u uw telefoon gebruikt.",
+          "questionZh": "您多久使用一次手机？也请说说用手机做什么。"
+        },
+        {
+          "question": "Ik was vandaag te laat op mijn werk. Waarom bent u wel eens te laat? Zeg ook wat u dan doet.",
+          "questionZh": "我今天上班迟到了。您有时为什么迟到？也请说说那时会做什么。"
+        },
+        {
+          "question": "Wat leest u graag? Zeg ook hoe vaak u leest.",
+          "questionZh": "您喜欢读什么？也请说说多久读一次。"
+        },
+        {
+          "question": "Ik krijg het liefst bloemen als ik jarig ben. Wat krijgt u het liefst cadeau? Vertel ook waarom.",
+          "questionZh": "我过生日时最喜欢收到花。您最喜欢收到什么礼物？也请说明原因。"
+        },
+        {
+          "question": "Wat voor eten maakt u het liefst? Vertel ook hoe u dat maakt.",
+          "questionZh": "您最喜欢做什么食物？也请说说怎么做。"
+        },
+        {
+          "question": "Ik wil graag leren schilderen. Wat wilt u graag leren? Zeg ook waar u dat kunt leren.",
+          "questionZh": "我想学习画画。您想学什么？也请说说在哪里可以学。"
+        },
+        {
+          "question": "Wat doet u het liefst als het mooi weer is? Zeg ook waar u dat doet.",
+          "questionZh": "天气好时您最喜欢做什么？也请说说在哪里做。"
+        },
+        {
+          "question": "Wat voor werk doet u nu? Vertel ook wat voor werk u vroeger deed.",
+          "questionZh": "您现在做什么工作？也请说说以前做什么工作。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.adappel.nl/_files/ugd/be6a50_790197e458aa460793c457ab0a8f8f41.pdf",
+      "questions": [
+        {
+          "question": "Veel Nederlanders eten om zes uur ‘s avonds. Wat vindt u daarvan? Zeg ook hoe laat u zelf meestal eet.",
+          "questionZh": "很多荷兰人晚上六点吃饭。您对此怎么看？也请说说您自己通常几点吃饭。"
+        },
+        {
+          "question": "Naar welke muziek luistert u graag? Zeg ook hoe vaak u daarnaar luistert.",
+          "questionZh": "您喜欢听什么音乐？也请说说多久听一次。"
+        },
+        {
+          "question": "Ik houd niet van katten. Welk dier vindt u niet leuk? Vertel ook waarom.",
+          "questionZh": "我不喜欢猫。您不喜欢什么动物？也请说明原因。"
+        },
+        {
+          "question": "Ik heb geen rijbewijs. Hebt u een rijbewijs? Vertel ook hoe u dat vindt.",
+          "questionZh": "我没有驾照。您有驾照吗？也请说说您对此的感受。"
+        },
+        {
+          "question": "Wat gaat u morgen doen? Vertel ook hoe laat u dat gaat doen.",
+          "questionZh": "您明天要做什么？也请说说几点做。"
+        },
+        {
+          "question": "Wat is de mooiste plaats waar u geweest bent? Vertel ook waarom u daar was.",
+          "questionZh": "您去过的最美的地方是哪里？也请说说当时为什么去那里。"
+        },
+        {
+          "question": "Ik werk graag samen met anderen. Hoe werkt u het liefst? Vertel ook waarom.",
+          "questionZh": "我喜欢和别人一起工作。您最喜欢怎么工作？也请说明原因。"
+        },
+        {
+          "question": "Ik ga graag naar het strand. Wat vindt u leuk aan het strand? Vertel ook wat u niet leuk vindt aan het strand.",
+          "questionZh": "我喜欢去海滩。您喜欢海滩的什么？也请说说不喜欢海滩的什么。"
+        },
+        {
+          "question": "Wat vindt u van het weer in Nederland? Vertel ook hoe het weer is in uw eigen land.",
+          "questionZh": "您觉得荷兰的天气怎么样？也请介绍自己国家的天气。"
+        },
+        {
+          "question": "Ik wandel vaak naar mijn werk. Wat vindt u van wandelen? Vertel ook waarom.",
+          "questionZh": "我经常步行去上班。您觉得散步怎么样？也请说明原因。"
+        },
+        {
+          "question": "Wat was er deze week in het nieuws? Zeg ook wat u daarvan vindt.",
+          "questionZh": "这周新闻里发生了什么？也请说说您的看法。"
+        },
+        {
+          "question": "Ik vind het belangrijk om gezond te eten. Wat vindt u gezond? Vertel ook wat u niet gezond vindt.",
+          "questionZh": "我觉得健康饮食很重要。您觉得什么健康？也请说说什么不健康。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.adappel.nl/_files/ugd/be6a50_ef35012ec0b947de9f432c0e7e8fc6c7.pdf",
+      "questions": [
+        {
+          "question": "Ik woon in het centrum van een grote stad. Waar woont u? Vertel ook hoe u dat vindt.",
+          "questionZh": "我住在一个大城市的市中心。您住在哪里？也请说说您觉得那里怎么样。"
+        },
+        {
+          "question": "Met wie eet u meestal samen? Zeg ook waar u het liefst eet.",
+          "questionZh": "您通常和谁一起吃饭？也请说说最喜欢在哪里吃。"
+        },
+        {
+          "question": "Waar hebt u Nederlandse les? Zeg ook hoe lang u al les hebt.",
+          "questionZh": "您在哪里上荷兰语课？也请说说已经上了多久。"
+        },
+        {
+          "question": "Ik heb een nieuwe trui gekocht. Wat hebt u kort geleden gekocht? Vertel ook waar u dat hebt gekocht.",
+          "questionZh": "我买了一件新毛衣。您最近买了什么？也请说说在哪里买的。"
+        },
+        {
+          "question": "Wat vindt u beter in uw eigen land dan in Nederland? Vertel ook waarom.",
+          "questionZh": "您觉得自己国家的什么比荷兰更好？也请说明原因。"
+        },
+        {
+          "question": "Welke stad zou u graag willen zien? Zeg ook wat u daar wilt doen.",
+          "questionZh": "您想去看看哪座城市？也请说说想在那里做什么。"
+        },
+        {
+          "question": "Ik heb op school leren lezen. Wat hebt u op school geleerd? Zeg ook wat u het leukst vond om te leren.",
+          "questionZh": "我在学校学会了阅读。您在学校学过什么？也请说说最喜欢学什么。"
+        },
+        {
+          "question": "Ik moet soms ’s nachts werken. Wanneer werkt u het liefst? Vertel ook waarom.",
+          "questionZh": "我有时必须上夜班。您最喜欢什么时候工作？也请说明原因。"
+        },
+        {
+          "question": "Hoe vaak leest u de krant? Vertel ook wat u van de krant vindt.",
+          "questionZh": "您多久看一次报纸？也请说说您对报纸的看法。"
+        },
+        {
+          "question": "Wat kunt u goed? Vertel ook van wie u dat geleerd hebt.",
+          "questionZh": "您擅长什么？也请说说是跟谁学的。"
+        },
+        {
+          "question": "Wat voor eten maakt u het liefst? Vertel ook wat u daarvoor nodig hebt.",
+          "questionZh": "您最喜欢做什么食物？也请说说做它需要什么。"
+        },
+        {
+          "question": "Waarmee speelde u vroeger het liefst? Vertel ook waar.",
+          "questionZh": "您小时候最喜欢玩什么或和谁玩？也请说说在哪里玩。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.adappel.nl/_files/ugd/be6a50_2a69a06c6b38415cba25e1801f02537a.pdf",
+      "questions": [
+        {
+          "question": "Wat vindt u de leukste dag van de week? Vertel ook waarom.",
+          "questionZh": "您觉得一周中哪天最好？也请说明原因。"
+        },
+        {
+          "question": "Met wie woont u in uw huis? Vertel ook hoe lang u daar al woont.",
+          "questionZh": "您和谁一起住？也请说说已经在那里住了多久。"
+        },
+        {
+          "question": "Wat doet u het liefst in uw vrije tijd? Vertel ook hoe vaak u dat doet.",
+          "questionZh": "您空闲时最喜欢做什么？也请说说多久做一次。"
+        },
+        {
+          "question": "Wat vindt u een leuk programma op tv? Vertel ook waar dat over gaat.",
+          "questionZh": "您喜欢什么电视节目？也请说说节目讲什么。"
+        },
+        {
+          "question": "Wat vindt u van uw buren? Vertel ook hoe lang u ze al kent.",
+          "questionZh": "您觉得自己的邻居怎么样？也请说说已经认识他们多久了。"
+        },
+        {
+          "question": "Waar ging u vroeger naar school? Vertel ook iets over die school.",
+          "questionZh": "您以前在哪里上学？也请介绍一下那所学校。"
+        },
+        {
+          "question": "Welke sport vindt u leuk om naar te kijken? Vertel ook waarom.",
+          "questionZh": "您喜欢看什么运动？也请说明原因。"
+        },
+        {
+          "question": "Nederland ligt aan zee. Hoe vaak gaat u naar zee? Vertel ook wat u daar dan doet.",
+          "questionZh": "荷兰靠海。您多久去一次海边？也请说说在那里做什么。"
+        },
+        {
+          "question": "Naar welk land wilt u graag een keer gaan? Vertel ook waarom.",
+          "questionZh": "您想找机会去哪个国家？也请说明原因。"
+        },
+        {
+          "question": "Wat voor huis hebt u nu? Vertel ook wat voor huis u vroeger had.",
+          "questionZh": "您现在住什么样的房子？也请说说以前住什么样的房子。"
+        },
+        {
+          "question": "Nederlanders hebben vaak haast. Wat vindt u daarvan? Vertel ook wanneer u haast hebt.",
+          "questionZh": "荷兰人经常很匆忙。您对此怎么看？也请说说自己什么时候会赶时间。"
+        },
+        {
+          "question": "U moet werken, maar u bent ziek. Wat doet u dan? Vertel ook waarom.",
+          "questionZh": "您需要上班，但生病了。您会怎么做？也请说明原因。"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "sourceUrl": "https://www.youtube.com/watch?v=_tkoK4nhpVU",
+      "questions": [
+        {
+          "question": "Ik ga drie keer per jaar op vakantie. Hoe vaak gaat u op vakantie? En waar gaat u dan naartoe?",
+          "questionZh": "我一年去度假三次。您多久去度假一次，去哪里？"
+        },
+        {
+          "question": "Ik spreek vier talen en mijn moedertaal is Nederlands. Wat is uw moedertaal en welke talen spreekt u?",
+          "questionZh": "我会说四种语言，母语是荷兰语。您的母语是什么，会说哪些语言？"
+        },
+        {
+          "question": "Ik heb twee zussen en veel neven en nichten. Wat kunt u vertellen over uw familie?",
+          "questionZh": "我有两个姐妹，还有很多堂表兄弟姐妹。您能介绍一下自己的家人吗？"
+        },
+        {
+          "question": "Mijn dag begint altijd om zes uur in de ochtend. Hoe laat begint uw dag en wat doet u dan het eerst?",
+          "questionZh": "我的一天总是早上六点开始。您的一天几点开始，首先做什么？"
+        },
+        {
+          "question": "Ik woon in een rijtjeshuis in Heemstede. Waar woont u? En wat voor contact heeft u met uw buren?",
+          "questionZh": "我住在海姆斯泰德的一栋联排房屋里。您住在哪里？和邻居有什么来往？"
+        },
+        {
+          "question": "Ik doe allerlei dingen om gezond te blijven. Wat doet u allemaal om gezond te blijven?",
+          "questionZh": "我做各种事情来保持健康。您做些什么来保持健康？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Kirsten zit niet in haar auto. Wat doet zij? En waarom zit zij volgens u niet in de auto?",
+          "questionZh": "请看图片。克尔斯滕没有坐在自己的车里。她在做什么？您觉得她为什么不坐在车里？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Henk gaat naar zijn werk. Hoe reist hij? En hoe lang moet hij volgens u reizen naar zijn werk?",
+          "questionZh": "请看图片。亨克去上班。他怎么去？您觉得他去上班需要多久？"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Waar gaat u liever naartoe? Vertel ook waarom u dat het liefste doet.",
+          "questionZh": "请看这些图片。您更喜欢去哪里？也请说说为什么最喜欢这样做。"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Waar gaat u liever uit eten, in een snackbar of in een restaurant? Hoe vaak gaat u daar naartoe?",
+          "questionZh": "请看这些图片。您更喜欢去快餐店还是餐馆吃饭？您多久去一次？"
+        },
+        {
+          "question": "David werkt in een garage. Kijk naar de plaatjes. Welke dingen moet hij doen? Gebruik alle plaatjes.",
+          "questionZh": "大卫在车库工作。请看这些图片。他需要做哪些事情？请使用所有图片。"
+        },
+        {
+          "question": "Karina werkt in een vliegtuig. Kijk naar de plaatjes. Wat moet zij doen? Gebruik alle plaatjes.",
+          "questionZh": "卡丽娜在飞机上工作。请看这些图片。她需要做什么？请使用所有图片。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.youtube.com/watch?v=Oe2mXQSvrIc",
+      "questions": [
+        {
+          "question": "Ik heb mijn huis modern ingericht. Hoe heeft u uw huis ingericht? Vertel ook waarom u dat zo heeft gedaan.",
+          "questionZh": "我把家布置成了现代风格。您的家是什么风格？也请说说为什么这样布置。"
+        },
+        {
+          "question": "Ik wil later in Singapore gaan wonen. Dat is mijn ideale stad. Wat is uw ideale plaats? En vertel ook waarom.",
+          "questionZh": "我以后想住在新加坡，那是我理想中的城市。您理想中的地方是哪里？也请说明原因。"
+        },
+        {
+          "question": "Ik ben weleens boos. Bent u ook weleens boos? In welke situaties bent u boos?",
+          "questionZh": "我有时会生气。您也有时会生气吗？在什么情况下会生气？"
+        },
+        {
+          "question": "Ik eet elke dag muesli en fruit bij mijn ontbijt en ik drink ook thee. Wat neemt u bij uw ontbijt?",
+          "questionZh": "我每天早餐吃麦片和水果，也喝茶。您早餐吃喝什么？"
+        },
+        {
+          "question": "Amsterdam is de hoofdstad van Nederland. In Amsterdam zijn grachten en veel oude huizen. Er zijn ook veel musea in Amsterdam. Wat kunt u vertellen over de hoofdstad van uw eigen land?",
+          "questionZh": "阿姆斯特丹是荷兰的首都。那里有运河和许多老房子，也有很多博物馆。您能介绍一下自己国家的首都吗？"
+        },
+        {
+          "question": "Sommige mensen hebben een vakantiehuis. Waar zou u een vakantiehuis willen hebben? En vertel ook waarom juist daar.",
+          "questionZh": "有些人拥有度假屋。您想在哪里有一间度假屋？也请说说为什么选那里。"
+        },
+        {
+          "question": "Kijk naar het plaatje. Diego houdt van uitgaan. Wat doet hij? En waar is hij volgens u?",
+          "questionZh": "请看图片。迭戈喜欢外出玩。他在做什么？您觉得他在哪里？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Layla gaat naar een concert. Waar is het concert, volgens u? En hoe heeft ze haar kaartje gekocht?",
+          "questionZh": "请看图片。莱拉去参加音乐会。您觉得音乐会在哪里？她是怎么买到票的？"
+        },
+        {
+          "question": "Kijk naar het plaatje. U gaat van uw huis naar het station. Met welk vervoermiddel gaat u het liefst? En hoe vaak gaat u naar het station?",
+          "questionZh": "请看图片。您从家里去车站。您最喜欢使用什么交通工具？您多久去一次车站？"
+        },
+        {
+          "question": "Kijk naar het plaatje. U gaat naar Spanje. Hoe reist u het liefst? Vertel ook wat u gaat doen in Spanje.",
+          "questionZh": "请看图片。您要去西班牙。您最喜欢怎么去？也请说说您到西班牙后要做什么。"
+        },
+        {
+          "question": "Juan is de hele dag bezig op zijn laptop. Kijk naar de plaatjes. Waarvoor gebruikt hij zijn computer? Gebruik alle plaatjes.",
+          "questionZh": "胡安整天都在用笔记本电脑。请看这些图片。他用电脑做什么？请使用所有图片。"
+        },
+        {
+          "question": "Melissa volgt een cursus. Kijk naar de plaatjes. Welke dingen gebruikt zij bij haar cursus? Gebruik alle plaatjes.",
+          "questionZh": "梅丽莎在上一个课程。请看这些图片。她上课时使用什么东西？请使用所有图片。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.youtube.com/watch?v=LpmHcxO1GIE",
+      "questions": [
+        {
+          "question": "Ik vind het leuk om een cadeautje te krijgen. Vindt u het leuk om cadeautjes te krijgen? Vertel ook wat u het leukst vindt om te krijgen.",
+          "questionZh": "我喜欢收到礼物。您喜欢收到礼物吗？也请说说最喜欢收到什么。"
+        },
+        {
+          "question": "Ik woon in Rotterdam. In welke stad woont u nu en sinds wanneer woont u daar?",
+          "questionZh": "我住在鹿特丹。您现在住在哪座城市？从什么时候开始住在那里？"
+        },
+        {
+          "question": "Mijn hobby is boeken lezen. Wat doet u het liefst in uw vrije tijd?",
+          "questionZh": "我的爱好是读书。您空闲时最喜欢做什么？"
+        },
+        {
+          "question": "Ik vind Chinees een heel moeilijke taal. Vindt u Nederlands een moeilijke taal? En hoelang leert u al Nederlands?",
+          "questionZh": "我觉得中文非常难。您觉得荷兰语难吗？已经学了多久？"
+        },
+        {
+          "question": "Mijn kinderen gaan naar de basisschool. Wat weet u van de Nederlandse basisschool?",
+          "questionZh": "我的孩子们上小学。您了解荷兰的小学什么？"
+        },
+        {
+          "question": "Ik ben leraar Nederlands. Wat is uw beroep en hoe lang bent u dat al?",
+          "questionZh": "我是一名荷兰语老师。您的职业是什么？做这个职业已经多久了？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Paula heeft een computer. Wat is het probleem? Wat kan zij het beste doen?",
+          "questionZh": "请看图片。宝拉有一台电脑。出了什么问题？她最好做什么？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Vincent krijgt veel e-mails. Wat gaat hij volgens u doen met deze e-mails? Wat doet u zelf met uw e-mails?",
+          "questionZh": "请看图片。文森特收到了很多邮件。您觉得他会怎么处理这些邮件？您自己怎么处理邮件？"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Wat doet u liever in de vakantie? Vertel ook wanneer u op vakantie gaat.",
+          "questionZh": "请看这些图片。您假期更喜欢做什么？也请说说您什么时候去度假。"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Hoe gaat u het liefst op vakantie? Vertel ook hoe vaak u met het vliegtuig reist.",
+          "questionZh": "请看这些图片。您最喜欢怎么去度假？也请说说您多久坐一次飞机。"
+        },
+        {
+          "question": "Tamara gaat naar een restaurant. Kijk naar de plaatjes. Wat doet zij in het restaurant? En met wie is zij daar? Gebruik alle plaatjes.",
+          "questionZh": "塔玛拉去餐馆。请看这些图片。她在餐馆做什么？她和谁在那里？请使用所有图片。"
+        },
+        {
+          "question": "Vladimir loopt door de stad en hij ziet drie artiesten. Kijk naar de plaatjes. Wat ziet hij als hij door de stad loopt? Gebruik alle plaatjes.",
+          "questionZh": "弗拉基米尔走在城里，看到三位街头艺人。请看这些图片。他在城里走时看到了什么？请使用所有图片。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.youtube.com/watch?v=_JVTi1vheeg",
+      "questions": [
+        {
+          "question": "Reist u vaak met de bus? Vertel ook waarom.",
+          "questionZh": "您经常乘公交车吗？也请说明原因。"
+        },
+        {
+          "question": "Wat vindt u een leuk programma op tv? Vertel ook welk programma u niet leuk vindt.",
+          "questionZh": "您喜欢什么电视节目？也请说说不喜欢哪个节目。"
+        },
+        {
+          "question": "Welk fruit eet u graag? Vertel ook hoe vaak u fruit eet.",
+          "questionZh": "您喜欢吃什么水果？也请说说多久吃一次水果。"
+        },
+        {
+          "question": "In Nederland regent het vaak. Wat vindt u daarvan? Vertel ook hoe het weer is in uw eigen land.",
+          "questionZh": "荷兰经常下雨。您对此怎么看？也请介绍自己国家的天气。"
+        },
+        {
+          "question": "Hoe vaak gebruikt u uw telefoon? Vertel ook waarvoor u uw telefoon gebruikt.",
+          "questionZh": "您多久使用一次手机？也请说说用手机做什么。"
+        },
+        {
+          "question": "Ik was vandaag te laat op mijn werk. Waarom bent u weleens te laat? Zeg ook wat u dan doet!",
+          "questionZh": "我今天上班迟到了。您有时为什么迟到？也请说说那时会做什么。"
+        },
+        {
+          "question": "Kijk naar het plaatje. Het is vandaag 5 december. Wat doen veel Nederlanders op deze dag? En wat doet u op 5 december?",
+          "questionZh": "请看图片。今天是12月5日。很多荷兰人在这一天做什么？您在12月5日做什么？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Het is vandaag 27 april, Koningsdag. Wat doen veel Nederlanders op deze dag? En wat doet u op Koningsdag?",
+          "questionZh": "请看图片。今天是4月27日，国王节。很多荷兰人在这一天做什么？您在国王节做什么？"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Waar woont u liever, in een stad of in een dorp? Vertel ook waarom.",
+          "questionZh": "请看这些图片。您更喜欢住在城市还是村庄？也请说明原因。"
+        },
+        {
+          "question": "Kijk naar de plaatjes. In welk huis woont u liever? Vertel ook waarom.",
+          "questionZh": "请看这些图片。您更喜欢住在哪种房子里？也请说明原因。"
+        },
+        {
+          "question": "Candy gaat graag op vakantie. Kijk naar de plaatjes. Vertel wat zij doet. Gebruik alle plaatjes.",
+          "questionZh": "坎迪喜欢去度假。请看这些图片。说说她做什么。请使用所有图片。"
+        },
+        {
+          "question": "Theo en Thea zijn op vakantie in Nederland. Kijk naar de plaatjes. Wat doen zij tijdens de vakantie? Gebruik alle plaatjes.",
+          "questionZh": "西奥和西娅在荷兰度假。请看这些图片。他们度假时做什么？请使用所有图片。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.youtube.com/watch?v=cqzgh_uaT0w",
+      "questions": [
+        {
+          "question": "Veel Nederlanders eten om zes uur 's avonds. Wat vindt u daarvan? Zeg ook hoe laat u zelf meestal eet.",
+          "questionZh": "很多荷兰人晚上六点吃饭。您对此怎么看？也请说说您自己通常几点吃饭。"
+        },
+        {
+          "question": "Naar welke muziek luistert u graag? Vertel ook hoe vaak u daarnaar luistert.",
+          "questionZh": "您喜欢听什么音乐？也请说说多久听一次。"
+        },
+        {
+          "question": "Ik houd niet van katten. Welk dier vindt u niet leuk? En vertel ook waarom.",
+          "questionZh": "我不喜欢猫。您不喜欢什么动物？也请说明原因。"
+        },
+        {
+          "question": "Ik heb geen rijbewijs. Hebt u een rijbewijs? Vertel ook hoe u dat vindt.",
+          "questionZh": "我没有驾照。您有驾照吗？也请说说您对此的感受。"
+        },
+        {
+          "question": "Wat gaat u morgen doen? Vertel ook hoe laat u dat gaat doen.",
+          "questionZh": "您明天要做什么？也请说说几点做。"
+        },
+        {
+          "question": "Wat is de mooiste plaats waar u geweest bent? Vertel ook waarom u daar was.",
+          "questionZh": "您去过的最美的地方是哪里？也请说说当时为什么去那里。"
+        },
+        {
+          "question": "Kijk naar het plaatje. Marleen droomt over een nieuw huis. Over wat voor soort huis droomt zij, volgens u? En is zo'n huis duur of goedkoop?",
+          "questionZh": "请看图片。玛琳梦想有一间新房子。您觉得她梦想什么样的房子？这样的房子贵还是便宜？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Vanessa heeft een huis gevonden. Hoeveel kamers heeft haar huis? En hoeveel kamers heeft uw huis?",
+          "questionZh": "请看图片。凡妮莎找到了一间房子。她的房子有几间房？您的房子有几间？"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Welk beroep past beter bij u? Vertel ook waarom.",
+          "questionZh": "请看这些图片。哪种职业更适合您？也请说明原因。"
+        },
+        {
+          "question": "Kijk naar de plaatjes. U ziet hier twee mensen. De een doet administratief werk, de ander werkt in de zorg. Welk beroep past beter bij u? Vertel ook of u veel of weinig geld kunt verdienen met dit beroep.",
+          "questionZh": "请看这些图片。这里有两个人，一个做行政工作，另一个做护理工作。哪种职业更适合您？也请说说这个职业能赚很多钱还是不多。"
+        },
+        {
+          "question": "Thomas heeft lunchtijd. Kijk naar de plaatjes. Vertel wat hij doet tijdens de lunch. Gebruik alle plaatjes.",
+          "questionZh": "托马斯到了午餐时间。请看这些图片。说说他午餐时做什么。请使用所有图片。"
+        },
+        {
+          "question": "Maria is met haar dochter in de winkel. Kijk naar de plaatjes. Vertel wat Maria koopt. Gebruik alle plaatjes.",
+          "questionZh": "玛丽亚和女儿在商店里。请看这些图片。说说她买什么。请使用所有图片。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.youtube.com/watch?v=uK6B2WPV5ac",
+      "questions": [
+        {
+          "question": "Ik woon in het centrum van een grote stad. Waar woont u? Vertel ook hoe u dat vindt.",
+          "questionZh": "我住在一个大城市的市中心。您住在哪里？也请说说您觉得那里怎么样。"
+        },
+        {
+          "question": "Met wie eet u meestal samen? Zeg ook waar u het liefst eet.",
+          "questionZh": "您通常和谁一起吃饭？也请说说最喜欢在哪里吃。"
+        },
+        {
+          "question": "Waar hebt u Nederlandse les? Zeg ook hoelang u al les hebt.",
+          "questionZh": "您在哪里上荷兰语课？也请说说已经上了多久。"
+        },
+        {
+          "question": "Ik heb een nieuwe trui gekocht. Wat hebt u kort geleden gekocht?",
+          "questionZh": "我买了一件新毛衣。您最近买了什么？"
+        },
+        {
+          "question": "Wat vindt u beter in uw eigen land dan in Nederland? Vertel ook waarom.",
+          "questionZh": "您觉得自己国家的什么比荷兰更好？也请说明原因。"
+        },
+        {
+          "question": "Welke stad zou u graag willen zien? Zeg ook wat u daar wilt doen!",
+          "questionZh": "您想去看看哪座城市？也请说说想在那里做什么。"
+        },
+        {
+          "question": "Kijk naar het plaatje. Fiep houdt van sport. Welke sport doet zij hier? En hoe vaak doet zij dat volgens u?",
+          "questionZh": "请看图片。菲普喜欢运动。她在这里做什么运动？您觉得她多久做一次？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Dafne is een sportieve vrouw. Van welke sport houdt zij? Doet zij haar sport liever alleen of samen met anderen?",
+          "questionZh": "请看图片。达芙妮是一位爱运动的女士。她喜欢什么运动？她更喜欢独自运动还是和别人一起？"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Welk schilderij vindt u mooier? Waar kunt u schilderijen bekijken?",
+          "questionZh": "请看这些图片。您觉得哪幅画更美？您可以在哪里看画？"
+        },
+        {
+          "question": "Kijk naar de plaatjes. U ziet twee dingen die Nederlanders eten, drop en appeltaart. Wat vindt u minder lekker? En wanneer eten Nederlanders volgens u appeltaart?",
+          "questionZh": "请看这些图片。这里有两种荷兰人吃的东西，甘草糖和苹果派。您觉得哪种不太好吃？您觉得荷兰人什么时候吃苹果派？"
+        },
+        {
+          "question": "U ziet hier een bouwvakker. Hij bouwt een huis. Kijk naar de plaatjes. Vertel wat een bouwvakker moet doen tijdens zijn werk. Gebruik alle plaatjes.",
+          "questionZh": "这里是一位建筑工人。他在建房子。请看这些图片。说说建筑工人工作时需要做什么。请使用所有图片。"
+        },
+        {
+          "question": "Priscilla maakt haar huis schoon. Kijk naar de plaatjes. Vertel wat zij doet. Gebruik alle plaatjes.",
+          "questionZh": "普里西拉在打扫家里。请看这些图片。说说她做什么。请使用所有图片。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.youtube.com/watch?v=cPwEoHUGwnE",
+      "questions": [
+        {
+          "question": "Ik doe mijn boodschappen bijna altijd met de fiets. Hoe doet u uw boodschappen?",
+          "questionZh": "我几乎总是骑自行车买日用品。您怎么买日用品？"
+        },
+        {
+          "question": "Ik houd van autorijden. Houdt u ook van autorijden? Vertel ook waarom u wel of niet van autorijden houdt.",
+          "questionZh": "我喜欢开车。您也喜欢开车吗？也请说明为什么喜欢或不喜欢。"
+        },
+        {
+          "question": "Ik luister elke dag naar het nieuws op de radio. Hoe vaak luistert u naar de radio? En wat hoort u het liefst op de radio?",
+          "questionZh": "我每天听收音机里的新闻。您多久听一次收音机？最喜欢在收音机上听什么？"
+        },
+        {
+          "question": "Ik ga graag naar een feestje in het weekend. Wat doet u het liefst in het weekend? En vertel ook waarom u dat leuk vindt.",
+          "questionZh": "我周末喜欢去参加聚会。您周末最喜欢做什么？也请说说为什么喜欢。"
+        },
+        {
+          "question": "Ik ontvang graag vrienden op bezoek. Ontvangt u graag vrienden? En wat doet u dan met uw vrienden?",
+          "questionZh": "我喜欢招待朋友来访。您喜欢接待朋友吗？您和朋友们会一起做什么？"
+        },
+        {
+          "question": "Ik vind de winter een heerlijk seizoen. Welk seizoen vindt u het prettigst? En vertel ook waarom.",
+          "questionZh": "我觉得冬天是个很棒的季节。您最喜欢哪个季节？也请说明原因。"
+        },
+        {
+          "question": "Kijk naar het plaatje. Kees gaat op vakantie. Wat heeft hij bij zich? En waar gaat hij volgens u naar toe?",
+          "questionZh": "请看图片。基斯要去度假。他带着什么？您觉得他要去哪里？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Wesley en Hannah zijn op reis. Wat doen zij? En waar zijn zij volgens u?",
+          "questionZh": "请看图片。韦斯利和汉娜在旅行。他们在做什么？您觉得他们在哪里？"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Welke sport vindt u het leukst om zelf te doen? Hoe vaak doet u deze sport?",
+          "questionZh": "请看这些图片。您最喜欢自己做什么运动？您多久做一次这项运动？"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Welke sport vindt u minder leuk? Is deze sport volgens u goed of slecht voor kinderen?",
+          "questionZh": "请看这些图片。您不太喜欢什么运动？您觉得这项运动对孩子好还是不好？"
+        },
+        {
+          "question": "Karel gaat een dagje naar Amsterdam. Kijk naar de plaatjes. Wat ziet hij in de stad? Gebruik alle plaatjes.",
+          "questionZh": "卡雷尔去阿姆斯特丹玩一天。请看这些图片。他在城里看到了什么？请使用所有图片。"
+        },
+        {
+          "question": "Dina gaat naar de Keukenhof. Kijk naar de plaatjes. Wat ziet zij daar? Gebruik alle plaatjes.",
+          "questionZh": "迪娜去库肯霍夫。请看这些图片。她在那里看到了什么？请使用所有图片。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.youtube.com/watch?v=b0zrI7QOGcc",
+      "questions": [
+        {
+          "question": "Veel Nederlanders hebben één of meer huisdieren. Heeft u ook huisdieren? Vertel ook waarom u wel of geen huisdieren heeft.",
+          "questionZh": "很多荷兰人养一只或多只宠物。您也养宠物吗？也请说明为什么养或不养。"
+        },
+        {
+          "question": "Als ik op vakantie ga, slaap ik het liefst in een luxe 5-sterrenhotel ergens in een warm land aan de zee. Waarheen gaat u het liefst op vakantie? En vertel ook waarom u dat leuk vindt.",
+          "questionZh": "我度假时最喜欢住在温暖国家海边的豪华五星级酒店。您最喜欢去哪里度假？也请说说为什么喜欢。"
+        },
+        {
+          "question": "Gaat u weleens op reis naar een mooie stad? Welke stad vindt u het mooist? En hoe gaat u naar die stad?",
+          "questionZh": "您有时会去美丽的城市旅行吗？您觉得哪座城市最美，怎么去那里？"
+        },
+        {
+          "question": "Ik vier mijn verjaardag het liefst met vrienden en familie. Wat doet u op uw verjaardag?",
+          "questionZh": "我最喜欢和朋友、家人一起庆祝生日。您过生日时做什么？"
+        },
+        {
+          "question": "Ik gebruik mijn telefoon heel vaak. Waarvoor gebruikt u uw telefoon?",
+          "questionZh": "我经常使用手机。您用手机做什么？"
+        },
+        {
+          "question": "In Nederland regent het heel vaak. Wat vindt u daarvan? En hoe vaak regent het in het land waar u geboren bent?",
+          "questionZh": "荷兰经常下雨。您对此有什么看法？您出生的国家多久下雨一次？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Lea eet in een restaurant. Wat eet zij, volgens u? Vertel ook hoe duur haar maaltijd volgens u is.",
+          "questionZh": "请看图片。莉娅在餐馆吃饭。您觉得她吃什么？也请说说您觉得这顿饭多少钱。"
+        },
+        {
+          "question": "Kijk naar het plaatje. Karin is op de markt. Met wie is zij op de markt? Vertel ook wat zij volgens u gaat kopen.",
+          "questionZh": "请看图片。卡琳在市场里。她和谁一起去市场？也请说说您觉得她准备买什么。"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Gebruikt u liever een laptop of een grote computer? Vertel ook waarom.",
+          "questionZh": "请看这些图片。您更喜欢用笔记本电脑还是台式电脑？也请说明原因。"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Wat doet u op sociale media, zoals Facebook of Instagram? En wat vindt u van Facebook?",
+          "questionZh": "请看这些图片。您在 Facebook 或 Instagram 等社交媒体上做什么？您觉得 Facebook 怎么样？"
+        },
+        {
+          "question": "Eduardo is in de sportschool. Kijk naar de plaatjes. Wat doet hij in de sportschool? Gebruik alle plaatjes.",
+          "questionZh": "爱德华多在健身房。请看这些图片。他在健身房做什么？请使用所有图片。"
+        },
+        {
+          "question": "Ingrid kijkt naar een sportwedstrijd. Kijk naar de plaatjes. Naar welke sport kijkt zij en waar kijkt zij naar de wedstrijd? Zeg ook wat zij doet bij de wedstrijd. Gebruik alle plaatjes.",
+          "questionZh": "英格丽德在看体育比赛。请看这些图片。她看什么运动，在哪里看比赛？也请说说她看比赛时做什么。请使用所有图片。"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://www.youtube.com/watch?v=FM7AOEA-Ddw",
+      "questions": [
+        {
+          "question": "Ik hou van mooie kleren en ik geef veel geld uit aan kleding. Waar geeft u het meeste geld aan uit?",
+          "questionZh": "我喜欢漂亮的衣服，也在衣服上花很多钱。您花钱最多的是哪方面？"
+        },
+        {
+          "question": "Ik hou van het strand. Andere mensen houden van bergen of bossen. Weer andere mensen houden van het leven in de grote stad. Wat vindt u het leukst? En vertel ook waarom.",
+          "questionZh": "我喜欢海滩。有些人喜欢山或森林，还有些人喜欢大城市的生活。您最喜欢什么？也请说明原因。"
+        },
+        {
+          "question": "In welk land zou u het liefst willen wonen? En vertel ook waarom.",
+          "questionZh": "您最想住在哪个国家？也请说明原因。"
+        },
+        {
+          "question": "Ik koop wel eens tweedehands spullen. Doet u dat ook wel eens? En wat koopt u dan?",
+          "questionZh": "我有时买二手物品。您有时也买吗？会买什么？"
+        },
+        {
+          "question": "Ik kook graag. Ik vind het leuk om speciale gerechten te maken. Kookt u ook graag? En wat maakt u dan voor eten?",
+          "questionZh": "我喜欢做饭，喜欢做特别的菜。您也喜欢做饭吗？会做什么食物？"
+        },
+        {
+          "question": "Ik ga elke ochtend 5 kilometer rennen. Wat vindt u van mensen die elke dag sporten? En doet u zelf ook aan sport?",
+          "questionZh": "我每天早上跑五公里。您怎么看每天运动的人？您自己也运动吗？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Dit is Mario. Wat is zijn beroep? Wat heeft hij in zijn rechterhand?",
+          "questionZh": "请看图片。这是马里奥。他的职业是什么？他右手里拿着什么？"
+        },
+        {
+          "question": "Kijk naar het plaatje. Thomas is verkoper. Wat verkoopt hij? Werkt hij in een grote stad of in een klein dorpje... wat denkt u?",
+          "questionZh": "请看图片。托马斯是售货员。他卖什么？您觉得他在大城市还是小村庄里工作？"
+        },
+        {
+          "question": "Kijk naar de plaatjes. Hoe doet u de boodschappen, in de gewone supermarkt of online? Vertel ook in welke winkel of op welke website u de boodschappen doet.",
+          "questionZh": "请看这些图片。您在普通超市还是网上买日用品？也请说说在哪家商店或哪个网站购买。"
+        },
+        {
+          "question": "Kijk naar de plaatjes. U ziet hier twee drankjes. Wat kiest u om te drinken? En hoe vaak drinkt u dat?",
+          "questionZh": "请看这些图片。这里有两种饮料。您选择喝哪种？您多久喝一次？"
+        },
+        {
+          "question": "Adriaan is politieagent. Kijk naar de plaatjes. Vertel wat hij moet doen. Gebruik alle plaatjes.",
+          "questionZh": "阿德里安是一名警察。请看这些图片。说说他必须做什么。请使用所有图片。"
+        },
+        {
+          "question": "Tess staat in de file. Kijk naar de plaatjes. Vertel wat zij doet. Gebruik alle plaatjes.",
+          "questionZh": "苔丝堵车了。请看这些图片。说说她做什么。请使用所有图片。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "card-211-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij maakt haar tanden schoon. Zij doet dat twee keer per dag.",
+    "spoken": "Zij maakt haar tanden schoon Zij doet dat twee keer per dag",
+    "sha256": "25618cdf8a2855c90ea375eda3ba9e059c73e4f7cd0bd866367bb8c5199d2257"
+  },
+  "card-219-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij gebruikt zeep. Zij wast haar handen. Zij droogt haar handen af.",
+    "spoken": "Zij gebruikt zeep Zij wast haar handen Zij droogt haar handen af",
+    "sha256": "fe12db9931271b35f15157a407fbd23e55863982ed25cecb98d33205a0105790"
+  },
+  "card-277-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "De kamer is vies. Sam maakt zijn kamer schoon. Hij maakt de vloer schoon. Hij drinkt thee op de bank.",
+    "spoken": "De kamer is vies Sam maakt zijn kamer schoon Hij maakt de vloer schoon Hij drinkt thee op de bank",
+    "sha256": "83a336ad827a78a000fd7d5a2ac30322a26d4d1747f838586540af7002db4b66"
+  },
+  "netHousework": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hij maakt zijn kamer schoon. Ik gooi de vuilniszak weg. Zij doet de was in de wasmachine. Zij hangt de kleren op.",
+    "spoken": "Hij maakt zijn kamer schoon Ik gooi de vuilniszak weg Zij doet de was in de wasmachine Zij hangt de kleren op",
+    "sha256": "6a2149a49ba180fc9308de7042a8a199649b9a4b4d2ddff7ef5ddd54ea43abaa"
+  },
+  "washing": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik was mijn handen. Ik was mijn haar. Ik was mijn gezicht. Ik maak mijn tanden schoon. Ik droog mijn handen af.",
+    "spoken": "Ik was mijn handen Ik was mijn haar Ik was mijn gezicht Ik maak mijn tanden schoon Ik droog mijn handen af",
+    "sha256": "652cc4dfb17a13d27fa1f947d7fa47f57a47668bde7c104bafbddf9e73a17580"
+  },
+  "simpleActions": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij parkeert haar fiets. Zij parkeert de auto. Hij maakt zijn kamer schoon. Zij maakt haar tanden schoon. Zij doet haar jas aan. Hij doet de lamp aan. Hij doet zijn schoenen uit. Zij doet de tv uit. Hij gooit oude e-mails weg. Ik gooi de vuilniszak weg. Zij hangt de kleren op. Hij pompt zijn band op. Zij droogt haar handen af. Ik spreek met vrienden af. We gaan samen uit. Hij staat om zeven uur op. Hij gaat zijn kamer schoonmaken. Zij gaat haar jas aandoen. Hij moet zijn kamer schoonmaken.",
+    "spoken": "Zij parkeert haar fiets Zij parkeert de auto Hij maakt zijn kamer schoon Zij maakt haar tanden schoon Zij doet haar jas aan Hij doet de lamp aan Hij doet zijn schoenen uit Zij doet de tv uit Hij gooit oude e-mails weg Ik gooi de vuilniszak weg Zij hangt de kleren op Hij pompt zijn band op Zij droogt haar handen af Ik spreek met vrienden af We gaan samen uit Hij staat om zeven uur op Hij gaat zijn kamer schoonmaken Zij gaat haar jas aandoen Hij moet zijn kamer schoonmaken",
+    "sha256": "1bb64db2088e88d3deb4fd44df1c6d804a6675f0ec554de94fdfee69e3eebdba"
+  }
+}

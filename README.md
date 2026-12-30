@@ -1,5 +1,13 @@
 # KNM · English & Türkçe
 
+## 直接打开网页 · Open the websites
+
+**[▶ 打开「荷兰语 A2 口语练习」](https://leahcoding.github.io/dutch-study/speaking/)**
+
+点击上面的链接即可在浏览器练习，无需下载文件，也无需登录 GitHub。网页提供“口语自选题库”和“练一套 DUO”两种方式。
+
+KNM 学习网页：[English](https://leahcoding.github.io/dutch-study/?lang=en) · [Türkçe](https://leahcoding.github.io/dutch-study/?lang=tr)
+
 A separate English/Turkish edition of the personal KNM study website. Dutch questions and lesson text stay in Dutch. Use the language switch for English or Turkish explanations.
 
 - 523 question cards from 17 source videos, grouped into eight topics.
@@ -13,9 +21,9 @@ The Chinese edition is a separate project and is not modified by this copy.
 
 ## Dutch speaking practice · 荷兰语口语
 
-The [来福魔法口语学院](speaking/README.md) is included in `speaking/`, with its complete static webpage, 252 question cards, local question/answer audio, pictures, videos and tests.
+The [荷兰语 A2 口语练习](speaking/README.md) is included in `speaking/`. It provides 183 active questions across DUO official practice, Ad Appel 2025 videos and a supplementary practice deck, with local question/answer audio, pictures, videos, related expressions and a review list.
 
-Once GitHub Pages is enabled for this repository, open <https://leahcoding.github.io/dutch-study/speaking/>. For local setup, see [speaking/README.md](speaking/README.md). Run its checks with `npm run test:speaking`.
+Open <https://leahcoding.github.io/dutch-study/speaking/> to practice. For local setup, see [speaking/README.md](speaking/README.md). Run its checks with `npm run test:speaking`.
 
 ## Open the website
 

@@ -10,7 +10,7 @@
     return value.toISOString().slice(0, 10);
   }
   function hydrate(value) {
-    const state = { version: 1, cards: {}, days: {}, session: null, fishAwards: [] };
+    const state = { version: 1, cards: {}, days: {}, session: null };
     if (!value || typeof value !== 'object') return state;
     for (const [id, item] of Object.entries(value.cards || {})) {
       if (!/^\d+$/.test(id) || !item || !datePattern.test(item.due) || !datePattern.test(item.lastDate)) continue;
@@ -26,12 +26,11 @@
       const ids = key => [...new Set((Array.isArray(item[key]) ? item[key] : []).filter(id => Number.isInteger(id) && id > 0))];
       state.days[date] = { ids: ids('ids'), good: ids('good'), fresh: ids('fresh'), attempts: Math.max(0, Number(item.attempts) || 0) };
     }
-    state.fishAwards = [...new Set((Array.isArray(value.fishAwards) ? value.fishAwards : []).filter(key => /^\d{4}-\d{2}-\d{2}\|\d+$/.test(key)))];
     const session = value.session;
     if (session && datePattern.test(session.date) && Array.isArray(session.ids)) {
       const ids = session.ids.filter(id => Number.isInteger(id) && id > 0).slice(0, 64);
       const index = Number.isInteger(session.index) ? Math.max(0, Math.min(session.index, ids.length)) : 0;
-      state.session = { date: session.date, ids, index, mock: !!session.mock, placeId: typeof session.placeId === 'string' ? session.placeId : null };
+      state.session = { date: session.date, ids, index, mock: !!session.mock };
     }
     return state;
   }

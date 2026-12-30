@@ -1,0 +1,26 @@
+{
+  "unwell": {
+    "text": "Ik voel me niet lekker. Hij voelt zich niet lekker. Ik voel me niet goed. Hij voelt zich niet goed. Ik ben ziek. Hij is ziek. Ik heb koorts. Hij heeft koorts. Ik heb griep. Hij heeft griep. Ik ben verkouden. Hij is verkouden.",
+    "spoken": "Ik voel me niet lekker Hij voelt zich niet lekker Ik voel me niet goed Hij voelt zich niet goed Ik ben ziek Hij is ziek Ik heb koorts Hij heeft koorts Ik heb griep Hij heeft griep Ik ben verkouden Hij is verkouden",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "21b706ed201b5518db17fd3049a54a8d9a79205b6b2af9b02a62e4c1ee07a537"
+  },
+  "injury": {
+    "text": "Ik ben gevallen. Hij is gevallen. Ik ben gewond. Hij is gewond. Ik heb me bezeerd. Hij heeft zich bezeerd.",
+    "spoken": "Ik ben gevallen Hij is gevallen Ik ben gewond Hij is gewond Ik heb me bezeerd Hij heeft zich bezeerd",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "0cf4b797f3aba5290291e9cb83e8ce7bb1ade428acbe0bf0b4d09eef51497583"
+  },
+  "situations": {
+    "text": "Ik kan vandaag niet werken, want ik voel me niet lekker. Hij kan vandaag niet werken, want hij voelt zich niet lekker. Ik ga naar de huisarts, want ik ben ziek. Hij gaat naar de huisarts, want hij is ziek. Ik ben gevallen. Mijn knie doet pijn. Ik ben gewond. Santos is gevallen. Zijn knie doet pijn. Hij is gewond.",
+    "spoken": "Ik kan vandaag niet werken want ik voel me niet lekker Hij kan vandaag niet werken want hij voelt zich niet lekker Ik ga naar de huisarts want ik ben ziek Hij gaat naar de huisarts want hij is ziek Ik ben gevallen Mijn knie doet pijn Ik ben gewond Santos is gevallen Zijn knie doet pijn Hij is gewond",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "2dddbc624fae9ef10a04218aa25302bbb6f30cf0a6b1b45f966c52f13641eca7"
+  },
+  "pain": {
+    "text": "Mijn knie doet pijn. Zijn knie doet pijn. Mijn hoofd doet pijn. Zijn hoofd doet pijn. Mijn buik doet pijn. Zijn buik doet pijn. Mijn keel doet pijn. Zijn keel doet pijn. Mijn rug doet pijn. Zijn rug doet pijn. Mijn been doet pijn. Zijn been doet pijn. Mijn arm doet pijn. Zijn arm doet pijn. Mijn benen doen pijn. Zijn benen doen pijn. Ik heb pijn aan mijn rug. Hij heeft pijn aan zijn rug. Ik heb pijn aan mijn knie. Hij heeft pijn aan zijn knie.",
+    "spoken": "Mijn knie doet pijn Zijn knie doet pijn Mijn hoofd doet pijn Zijn hoofd doet pijn Mijn buik doet pijn Zijn buik doet pijn Mijn keel doet pijn Zijn keel doet pijn Mijn rug doet pijn Zijn rug doet pijn Mijn been doet pijn Zijn been doet pijn Mijn arm doet pijn Zijn arm doet pijn Mijn benen doen pijn Zijn benen doen pijn Ik heb pijn aan mijn rug Hij heeft pijn aan zijn rug Ik heb pijn aan mijn knie Hij heeft pijn aan zijn knie",
+    "voice": "nl-NL-FennaNeural",
+    "sha256": "2f5898a87ef572667df9027b72f3fddeec5012460913de8c117951e3688f50e3"
+  }
+}

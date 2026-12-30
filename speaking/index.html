@@ -3,11 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=./dist/">
-  <title>来福魔法口语学院</title>
-  <script>location.replace('./dist/' + location.search + location.hash);</script>
+  <meta http-equiv="refresh" content="0; url=./dist/?release=a2-20261230">
+  <title>荷兰语 A2 口语练习</title>
+  <script>
+    const destination = new URL('./dist/', location.href);
+    destination.search = location.search;
+    destination.searchParams.set('release', 'a2-20261230');
+    destination.hash = location.hash;
+    location.replace(destination.href);
+  </script>
 </head>
 <body>
-  <p><a href="./dist/">打开来福魔法口语学院</a></p>
+  <p><a href="./dist/?release=a2-20261230">打开荷兰语 A2 口语练习</a></p>
 </body>
 </html>

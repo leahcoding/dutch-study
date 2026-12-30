@@ -1,11 +1,11 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const coach = require('../dist/coach.js');
-const cards = require('../dist/speaking.js').cards.filter(card => /^(duo-official-|adappel-2025-)/.test(card.deckId));
+const cards = require('../dist/speaking.js').cards.filter(card => /^(duo-official-|adappel-2025-)/.test(card.deckId) || card.deckId === 'network');
 
-test('daily plan covers all 156 active cards in eight study days without needing hidden decks', () => {
+test('daily plan covers all active cards in ten study days without needing hidden decks', () => {
   const state = coach.hydrate(null);
-  for (let day = 0; day < 8; day++) {
+  for (let day = 0; day < 10; day++) {
     const date = coach.shiftDate('2026-11-03', day);
     const queue = coach.buildQueue(cards, state, date);
     assert.ok(queue.length <= 30);
@@ -15,7 +15,7 @@ test('daily plan covers all 156 active cards in eight study days without needing
       coach.record(state, id, 'good', date);
     }
   }
-  assert.equal(coach.summary(cards, state, '2026-11-10').covered, 156);
+  assert.equal(coach.summary(cards, state, '2026-11-12').covered, cards.length);
 });
 
 test('looking at an answer cannot be recorded as an independent answer', () => {

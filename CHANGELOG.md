@@ -2,8 +2,9 @@
 
 ## 2026-12-30
 
-- Add 来福魔法口语学院 under `speaking/`, including the full webpage, 252 question cards, local audio, images, videos and automated tests.
-- Add a `/speaking/` entry point and local setup instructions.
+- Publish 荷兰语 A2 口语练习 under `speaking/`, with 183 active questions, self-selected practice, complete DUO exam practice, local audio, images, videos, related expressions and a review list.
+- Put a direct practice link at the top of the repository homepage so visitors can open the webpage without signing in.
+- Correct the speaking upload to use the A2 practice project instead of the magic academy project.
 
 ## 0.1.1
 

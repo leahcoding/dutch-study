@@ -1,0 +1,368 @@
+{
+  "card-253-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik gooi het afval op dinsdag weg. Ik doe de zak in de container.",
+    "spoken": "Ik gooi het afval op dinsdag weg Ik doe de zak in de container",
+    "sha256": "146a23a38e96d2d3d26fadb2636579c705aeb9f568fcdac82c9ff0fbda2e36fe"
+  },
+  "card-253-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik breng het afval op maandagavond weg. Wanneer brengt u afval weg? Vertel ook hoe u dat doet.",
+    "spoken": "Ik breng het afval op maandagavond weg Wanneer brengt u afval weg Vertel ook hoe u dat doet",
+    "sha256": "e6717df7993d1543c018c8c40bf2c93f7d127132ad6ea1addba41f1e09bc3058"
+  },
+  "card-254-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik haal mijn medicijnen bij de apotheek. Gaat u weleens naar de apotheek? Vertel ook wanneer.",
+    "spoken": "Ik haal mijn medicijnen bij de apotheek Gaat u weleens naar de apotheek Vertel ook wanneer",
+    "sha256": "2e9c4a9ad30c5185283eea10e8a9c4adf7e4b4ae7f6cecd278817d4910f7b89a"
+  },
+  "card-254-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ja, ik ga soms naar de apotheek. Ik ga daarheen als ik ziek ben.",
+    "spoken": "Ja ik ga soms naar de apotheek Ik ga daarheen als ik ziek ben",
+    "sha256": "cc43aa857051fb3a31c6a3b835afdf37f5eedeed24322e4a3f44cd6c90c2d48e"
+  },
+  "card-255-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik koop brood in de supermarkt. Het is goedkoop. De winkel is dichtbij.",
+    "spoken": "Ik koop brood in de supermarkt Het is goedkoop De winkel is dichtbij",
+    "sha256": "2c5a7afcdafa2e3bf4fc1523fed6428ee92ff5aeb2e2d47d90cedfbd7d3578e6"
+  },
+  "card-255-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik koop op zaterdag brood bij de bakker. Waar koopt u meestal brood? Vertel ook waarom.",
+    "spoken": "Ik koop op zaterdag brood bij de bakker Waar koopt u meestal brood Vertel ook waarom",
+    "sha256": "363d5d638c81ddbebe1339f96a98f9a50b67b0985c338e63ea24e9a069dae648"
+  },
+  "card-256-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik oefen Nederlands met een klasgenoot. Met wie oefent u Nederlands? Vertel ook wat u samen doet.",
+    "spoken": "Ik oefen Nederlands met een klasgenoot Met wie oefent u Nederlands Vertel ook wat u samen doet",
+    "sha256": "7970a5e6d928b72a66b8918f4988f24d2152fbafe23e24bac144fcdc401f924d"
+  },
+  "card-256-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik oefen met mijn vriend. Wij praten Nederlands. Wij kijken samen tv.",
+    "spoken": "Ik oefen met mijn vriend Wij praten Nederlands Wij kijken samen tv",
+    "sha256": "61ab76011cd3267389e0b449d84ed5e9e2a38725459416ac1b0d8ef40026cd71"
+  },
+  "card-257-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Wat doet de man? Vertel ook wat u van zelfscannen vindt.",
+    "spoken": "Wat doet de man Vertel ook wat u van zelfscannen vindt",
+    "sha256": "e945515ee6727e167bfb130bc24f832c95e2bf01b770d7424fa21cd2f164cc0d"
+  },
+  "card-257-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hij scant zijn boodschappen. Ik vind dat handig. Ik vind dat snel.",
+    "spoken": "Hij scant zijn boodschappen Ik vind dat handig Ik vind dat snel",
+    "sha256": "fe3c2720ddbed95f1dd2f8c21977e4f9348c54e06bf969e21985172848d73a49"
+  },
+  "card-258-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Wat ziet u? Vertel ook waarom Nora daar is.",
+    "spoken": "Wat ziet u Vertel ook waarom Nora daar is",
+    "sha256": "2ddbdd183d61fd431abda0f4c03c363e5d41f2c2dd6b1f35e0be470aaa378d8f"
+  },
+  "card-258-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik zie een vrouw in de wachtkamer. Zij wacht op de dokter. Zij is ziek.",
+    "spoken": "Ik zie een vrouw in de wachtkamer Zij wacht op de dokter Zij is ziek",
+    "sha256": "4e75286d3fe7b712365c200592dc475e33b5b269641d038c760323856fe55a0c"
+  },
+  "card-259-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Wat doet Lisa? Vertel ook wat u graag kookt.",
+    "spoken": "Wat doet Lisa Vertel ook wat u graag kookt",
+    "sha256": "5ad7209a29bc97d029b948052111f48337b1d52bdb6371f0ef2d57b56ca59a51"
+  },
+  "card-259-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Lisa kijkt op haar tablet. Zij kookt. Ik kook graag rijst.",
+    "spoken": "Lisa kijkt op haar tablet Zij kookt Ik kook graag rijst",
+    "sha256": "71dcc4f6d0426d8061aa19d7f0503483c0f5e3a9c157fe87c2a897594e6aa5c1"
+  },
+  "card-260-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Dit is Rami. Vertel wat over Rami. Noem drie dingen.",
+    "spoken": "Dit is Rami Vertel wat over Rami Noem drie dingen",
+    "sha256": "c4474561dc90c0cfcbc9a27cd3d7c25e1613ebea6abdff079b6f33eee3806d4c"
+  },
+  "card-260-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Rami werkt in het park. Hij draagt een oranje vest. Hij gooit afval weg.",
+    "spoken": "Rami werkt in het park Hij draagt een oranje vest Hij gooit afval weg",
+    "sha256": "d3e133d45ffec4dd340c2d85e1d8fd138a63ff2d3918046a3039a06096216bd3"
+  },
+  "card-261-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Vertel wat er op het plaatje gebeurt. Vertel ook waarom hij/zij een paraplu heeft.",
+    "spoken": "Vertel wat er op het plaatje gebeurt Vertel ook waarom hij / zij een paraplu heeft",
+    "sha256": "393faffa95f041e825f2aec2a06b169b857f53019591238e936298a512627662"
+  },
+  "card-261-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hij wacht op de tram. Hij heeft een paraplu. Het regent.",
+    "spoken": "Hij wacht op de tram Hij heeft een paraplu Het regent",
+    "sha256": "99980f0cbd0d53de671f3acd574de30e98511b27e6e5b347f3c677bcb9bc8f01"
+  },
+  "card-262-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Vertel wat er op het plaatje gebeurt. Vertel ook hoe de mensen zich voelen.",
+    "spoken": "Vertel wat er op het plaatje gebeurt Vertel ook hoe de mensen zich voelen",
+    "sha256": "a0287d315e76dd1429b2e3cad73139670c2af1521324551a2cde06899f496425"
+  },
+  "card-262-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "De mensen vieren een verjaardag. Zij eten taart. Zij zijn blij.",
+    "spoken": "De mensen vieren een verjaardag Zij eten taart Zij zijn blij",
+    "sha256": "b06f1f11497882654ba3bc9ad61585444bd75c6aca89c4c174088d150f17ed18"
+  },
+  "card-263-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Vertel wat u op het plaatje ziet. Noem drie dingen.",
+    "spoken": "Vertel wat u op het plaatje ziet Noem drie dingen",
+    "sha256": "d61c6919163785114f6de825dfd714c250c5b892937e1efc9fd625b6b66ae73c"
+  },
+  "card-264-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Vertel wat u op het plaatje ziet. Noem drie dingen.",
+    "spoken": "Vertel wat u op het plaatje ziet Noem drie dingen",
+    "sha256": "48874e66be16ff55f7219fe7ac58ffdb492cea230fc83acedf4d97fcab164b5b"
+  },
+  "card-263-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik zie mensen op de markt. Zij kopen groente en fruit. Zij betalen.",
+    "spoken": "Ik zie mensen op de markt Zij kopen groente en fruit Zij betalen",
+    "sha256": "6a6296518a9086048a6725e0cbb03eb91a4a9c4e7a61da7619b5a624ca5c637b"
+  },
+  "card-265-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Wat doen de mannen? Vertel ook of u weleens bent verhuisd.",
+    "spoken": "Wat doen de mannen Vertel ook of u weleens bent verhuisd",
+    "sha256": "3bfa2c0bfe0719e8f683bcad9177a2d3abe92be7c61262c9c17a7920c141b5ff"
+  },
+  "card-264-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "De docent staat bij het bord. De studenten luisteren. Zij schrijven.",
+    "spoken": "De docent staat bij het bord De studenten luisteren Zij schrijven",
+    "sha256": "0073c3c6affd7964041a98ecd287f4ff3e1abb2d84830327d86b3bae09556eed"
+  },
+  "card-266-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Wat is het probleem? Wat kan zij nu het beste doen?",
+    "spoken": "Wat is het probleem Wat kan zij nu het beste doen",
+    "sha256": "2f0b96d8a33ecabcb78e254595d3bb58103ab8e17b679729167bc4bc858d8961"
+  },
+  "card-265-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "De mannen dragen dozen. Zij gaan verhuizen. Ik ben ook verhuisd.",
+    "spoken": "De mannen dragen dozen Zij gaan verhuizen Ik ben ook verhuisd",
+    "sha256": "6ecbd868634c73ec8f7f0dc2949dfa7f603c92fe25b8ae08e6ac3a4e4ed8a39c"
+  },
+  "card-266-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Haar fietsband is lek. Zij kan de fietsenmaker bellen.",
+    "spoken": "Haar fietsband is lek Zij kan de fietsenmaker bellen",
+    "sha256": "f66b83eb0a08fc2d1637708d70f4211421cec15cd1d4bc9e9bdf10f5b55e5518"
+  },
+  "card-267-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "U zoekt een plek om te studeren. Waar studeert u liever? Vertel ook waarom.",
+    "spoken": "U zoekt een plek om te studeren Waar studeert u liever Vertel ook waarom",
+    "sha256": "5df36a3a284771d42425f0f921dbcaf62da7e7d075d7262352d21a0849876c51"
+  },
+  "card-267-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik leer liever in de bibliotheek. Het is daar rustig.",
+    "spoken": "Ik leer liever in de bibliotheek Het is daar rustig",
+    "sha256": "c345b394c19350019c7e56b15360b524ccb0e17133f95ef5ddf9a4e7d19273b9"
+  },
+  "card-268-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik koop liever de warme jas. Ik draag die in de winter. Het is dan koud.",
+    "spoken": "Ik koop liever de warme jas Ik draag die in de winter Het is dan koud",
+    "sha256": "f3e27d2686b1a7a510ad1dde8dcb55f3cae6284ef8a47fcb74f9ae133e3ddc9a"
+  },
+  "card-268-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "U koopt een jas voor de winter. Welke jas koopt u liever? Vertel ook wanneer u die draagt.",
+    "spoken": "U koopt een jas voor de winter Welke jas koopt u liever Vertel ook wanneer u die draagt",
+    "sha256": "fad6f40e68648178045a85804e3da079d153b6a5575d29dfade3230d8f4e6708"
+  },
+  "card-269-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "U gaat met familie eten. Waar eet u liever? Vertel ook waarom.",
+    "spoken": "U gaat met familie eten Waar eet u liever Vertel ook waarom",
+    "sha256": "aafab8912f23a477ea060ffe89b30e0b4dc5f2aff586d168871dc71374033db9"
+  },
+  "card-269-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik eet liever thuis. Het is gezellig. Het is goedkoop.",
+    "spoken": "Ik eet liever thuis Het is gezellig Het is goedkoop",
+    "sha256": "3c5d31178e0e224e426617e39405ed14eca6935ee814891148c9cf1e3022bbe3"
+  },
+  "card-270-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Wat doet u liever? Vertel ook waarom.",
+    "spoken": "Wat doet u liever Vertel ook waarom",
+    "sha256": "cecc86cc316ed598106adb5ea0653f3c08b29364d7dbb816eabb8aab09f0a3db"
+  },
+  "card-270-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik wandel liever in het bos. Ik vind de natuur mooi.",
+    "spoken": "Ik wandel liever in het bos Ik vind de natuur mooi",
+    "sha256": "e67a460087fbbe5b1ab89a1799d5ba7a5dcddd6bcbef930aa434d51034686ff2"
+  },
+  "card-271-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Welk nagerecht eet u liever? Vertel ook waarom.",
+    "spoken": "Welk nagerecht eet u liever Vertel ook waarom",
+    "sha256": "36b1599347c1be6c8fdec0a8776042a8ba83575ee59d60e5837eb8fa4a9b14e2"
+  },
+  "card-271-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik eet liever fruit. Dat is gezond.",
+    "spoken": "Ik eet liever fruit Dat is gezond",
+    "sha256": "e11b0db7a53eb4b55a1bd11e54b8e9da3d4376e8ee333372d61f3e30b7e4cac2"
+  },
+  "card-272-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hoe betaalt u liever in de winkel? Vertel ook waarom.",
+    "spoken": "Hoe betaalt u liever in de winkel Vertel ook waarom",
+    "sha256": "0eceee2a556cce3231f11c8d0b80fa7eec651f7afcbdc6487e87f709fbc323fb"
+  },
+  "card-272-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik betaal liever met mijn pinpas. Dat is makkelijk.",
+    "spoken": "Ik betaal liever met mijn pinpas Dat is makkelijk",
+    "sha256": "17cbdd6bd5deda54d80f1aac6707743c9ee2a1d3fa7eac841080082afa0e8430"
+  },
+  "card-273-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Jamal gaat met de trein. Kijk naar de plaatjes. Vertel wat Jamal doet. Gebruik alle plaatjes.",
+    "spoken": "Jamal gaat met de trein Kijk naar de plaatjes Vertel wat Jamal doet Gebruik alle plaatjes",
+    "sha256": "b26361b2753e0675f68b12a9e137de7f4c427295a49d5cd240bddc02a9d60720"
+  },
+  "card-273-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Jamal koopt een kaartje. Hij wacht op de trein. Hij zit in de trein.",
+    "spoken": "Jamal koopt een kaartje Hij wacht op de trein Hij zit in de trein",
+    "sha256": "c26f6c1ddf27a10cf190f34d77e4f51063dac6d44e7da0ea7814d0671e9e6ef8"
+  },
+  "card-274-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Anika sorteert haar kleren. Zij doet kleren en zeep in de wasmachine. Zij hangt de kleren op.",
+    "spoken": "Anika sorteert haar kleren Zij doet kleren en zeep in de wasmachine Zij hangt de kleren op",
+    "sha256": "0a6774f9239daef8599682c7549a192aaa9b2400aba8c09c8f401d2eb8b2e8db"
+  },
+  "card-274-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Anika wast haar kleding. Kijk naar de plaatjes. Vertel wat Anika doet. Gebruik alle plaatjes.",
+    "spoken": "Anika wast haar kleding Kijk naar de plaatjes Vertel wat Anika doet Gebruik alle plaatjes",
+    "sha256": "0f31862c974cf0ba14b4be3a5c0de081bdb107426cb6dd1a3644561f252f9884"
+  },
+  "card-275-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Pedro zoekt werk. Kijk naar de plaatjes. Vertel wat Pedro doet. Gebruik alle plaatjes.",
+    "spoken": "Pedro zoekt werk Kijk naar de plaatjes Vertel wat Pedro doet Gebruik alle plaatjes",
+    "sha256": "47fef631944eb34a11faace2e9995605ec0743a31bd3ee464772cea82255982e"
+  },
+  "card-275-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Pedro zoekt werk op zijn laptop. Hij schrijft zijn cv. Hij praat met de man. Hij geeft de man een hand.",
+    "spoken": "Pedro zoekt werk op zijn laptop Hij schrijft zijn cv Hij praat met de man Hij geeft de man een hand",
+    "sha256": "32b1846614b53302223ba0f84076c4eed74f0ea36a5210eb78e99d702ae83051"
+  },
+  "card-276-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hassan schrijft een lijstje. Hij koopt groente op de markt. Hij kookt.",
+    "spoken": "Hassan schrijft een lijstje Hij koopt groente op de markt Hij kookt",
+    "sha256": "5debb2ca4c7327db13ee87ca2fbf02e52c7504aca4cfd53f7602ad996da4b53d"
+  },
+  "card-276-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hassan gaat naar de markt. Kijk naar de plaatjes. Vertel wat Hassan doet. Gebruik alle plaatjes.",
+    "spoken": "Hassan gaat naar de markt Kijk naar de plaatjes Vertel wat Hassan doet Gebruik alle plaatjes",
+    "sha256": "bb5b63021387f941c47fe5591347c544b927657087f2fff3c58d20339c39d2f9"
+  },
+  "card-277-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Sam ruimt zijn kamer op. Kijk naar de plaatjes. Vertel wat Sam doet. Gebruik alle plaatjes.",
+    "spoken": "Sam ruimt zijn kamer op Kijk naar de plaatjes Vertel wat Sam doet Gebruik alle plaatjes",
+    "sha256": "32cfd270dc6963c8317bb4d6ad481f564e68ccd3c42814982f9ab25598a654d4"
+  },
+  "card-277-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "De kamer is vies. Sam maakt zijn kamer schoon. Hij maakt de vloer schoon. Hij drinkt thee op de bank.",
+    "spoken": "De kamer is vies Sam maakt zijn kamer schoon Hij maakt de vloer schoon Hij drinkt thee op de bank",
+    "sha256": "83a336ad827a78a000fd7d5a2ac30322a26d4d1747f838586540af7002db4b66"
+  },
+  "card-278-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Nina leent een boek. Kijk naar de plaatjes. Vertel wat Nina doet. Gebruik alle plaatjes.",
+    "spoken": "Nina leent een boek Kijk naar de plaatjes Vertel wat Nina doet Gebruik alle plaatjes",
+    "sha256": "06f559fefaacecee94fd4a9814d86b372dc7c079cd84c57ba1877f879c560ba9"
+  },
+  "card-278-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Nina kiest een boek. Zij leent het boek. Zij leest thuis op de bank.",
+    "spoken": "Nina kiest een boek Zij leent het boek Zij leest thuis op de bank",
+    "sha256": "ae2aeb2c01f7382e7c8999b8582f791d912c55a0877f65312c5cf06fec59592f"
+  },
+  "card-279-question": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Yara stuurt een pakketje. Kijk naar de plaatjes. Vertel wat Yara doet. Gebruik alle plaatjes.",
+    "spoken": "Yara stuurt een pakketje Kijk naar de plaatjes Vertel wat Yara doet Gebruik alle plaatjes",
+    "sha256": "449d2bcd7a68eeadd9ec7d58cacc2694bc7abf4ea16ca10ae3d43b2cecdb0ab4"
+  },
+  "card-279-answer": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Yara doet spullen in een doos. Zij plakt het adres op de doos. Zij brengt de doos naar de winkel. Zij krijgt een bon. Zij gaat naar huis.",
+    "spoken": "Yara doet spullen in een doos Zij plakt het adres op de doos Zij brengt de doos naar de winkel Zij krijgt een bon Zij gaat naar huis",
+    "sha256": "8760cdc55e330dcf6c4e04f268316fcf0b591d7a50ae610b436ea3e8a7efd4de"
+  },
+  "netMoney": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hij scant de boodschappen. Ik pin. Ik betaal met mijn pinpas. Ik betaal contant. Ik krijg een bon.",
+    "spoken": "Hij scant de boodschappen Ik pin Ik betaal met mijn pinpas Ik betaal contant Ik krijg een bon",
+    "sha256": "f19bde22c9867421802b03ded4200330568161354701e57dd3cfeac21610dfbf"
+  },
+  "netHousework": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hij maakt zijn kamer schoon. Ik gooi de vuilniszak weg. Zij doet de was in de wasmachine. Zij hangt de kleren op.",
+    "spoken": "Hij maakt zijn kamer schoon Ik gooi de vuilniszak weg Zij doet de was in de wasmachine Zij hangt de kleren op",
+    "sha256": "6a2149a49ba180fc9308de7042a8a199649b9a4b4d2ddff7ef5ddd54ea43abaa"
+  },
+  "netWaiting": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij wacht op de bus. Zij wacht op de trein. Zij wacht op de dokter. Hij koopt een kaartje bij de automaat.",
+    "spoken": "Zij wacht op de bus Zij wacht op de trein Zij wacht op de dokter Hij koopt een kaartje bij de automaat",
+    "sha256": "e1d9da5000654e291934563e1ce08a58da95b38ff2a608e5b580adeb7643d9e0"
+  },
+  "netMoving": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij verhuizen. Hij draagt een doos. Hij tilt een doos op. Ik ben verhuisd.",
+    "spoken": "Zij verhuizen Hij draagt een doos Hij tilt een doos op Ik ben verhuisd",
+    "sha256": "18854186c625f50dbe1fb2badcf4c006c9f439bdff7f375439f3fed312714892"
+  },
+  "netWork": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Hij zoekt werk. Hij schrijft zijn cv. Hij heeft een gesprek. Hij geeft de man een hand.",
+    "spoken": "Hij zoekt werk Hij schrijft zijn cv Hij heeft een gesprek Hij geeft de man een hand",
+    "sha256": "ff51ba7849fdf4619f6f4986f5f8d01fbb4014810c375a4b9bdf4cc4c86813d1"
+  },
+  "netLibrary": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Zij kiest een boek. Zij leent een boek. Zij leest een boek. Zij brengt het boek terug.",
+    "spoken": "Zij kiest een boek Zij leent een boek Zij leest een boek Zij brengt het boek terug",
+    "sha256": "ab39fd95cf8238bf2c9814dd1345807c3f1e32562f9829e2dfa4c7b9a1b38ad5"
+  },
+  "netHealth": {
+    "voice": "nl-NL-FennaNeural",
+    "text": "Ik haal medicijnen bij de apotheek. Ik ga naar de huisarts. Ik ben ziek. Ik neem mijn medicijnen.",
+    "spoken": "Ik haal medicijnen bij de apotheek Ik ga naar de huisarts Ik ben ziek Ik neem mijn medicijnen",
+    "sha256": "55ae9db85a5dfb2a63add60adfca9109c218ef29e6c0d13d5137d1ee75bcd461"
+  }
+}
