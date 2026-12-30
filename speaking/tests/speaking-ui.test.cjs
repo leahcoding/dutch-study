@@ -25,8 +25,8 @@ function loadApp(saved = null, search = '?mode=speaking&deck=adappel-2025-1', st
   };
   const htmlIds = new Set([...fs.readFileSync(path.join(__dirname, '../dist/index.html'), 'utf8').matchAll(/id="([^"]+)"/g)].map(match=>match[1]));
   const context = vm.createContext({
-    document: { getElementById: id => htmlIds.has(id) ? element(id) : null, createElement: () => element("generated-" + created++), addEventListener() {} },
-    window: { DutchSpeaking: speaking, DutchExpansions: require('../dist/expansions.js'), DutchHealth: require('../dist/health-expressions.js') },
+    document: { documentElement: {}, getElementById: id => htmlIds.has(id) ? element(id) : null, createElement: () => element("generated-" + created++), addEventListener() {} },
+    window: { DutchSpeaking: speaking, DutchExpansions: require('../dist/expansions.js'), DutchHealth: require('../dist/health-expressions.js'), DutchEnglishCards: require('../dist/english-cards.js'), DutchEnglishExpressions: require('../dist/english-expressions.js'), DutchEnglishUI: require('../dist/english-ui.js') },
     Audio: class {
       constructor(src) { this.src = src; this.played = false; this.paused = false; audio.push(this); }
       play() { this.played = true; return Promise.resolve(); }
@@ -382,4 +382,58 @@ test('non-health questions keep their usual answer without the medical reference
  const {element}=loadApp();element('reveal-answer').click();
  assert.equal(element('health-reference').hidden,true);
  assert.equal(element('health-reference-groups').children.length,0);
+});
+
+test('English links translate questions and filters while keeping Dutch audio and review marks', () => {
+  const { element, audio, context, stored } = loadApp(null, '?lang=en&deck=adappel-2025-1');
+  assert.equal(context.document.title, 'Dutch A2 Speaking Practice');
+  assert.equal(context.document.documentElement.lang, 'en');
+  element('reveal-answer').click();
+  assert.match(element('speaking-question-zh').textContent, /three times a year/);
+  assert.match(element('speaking-answer-zh').textContent, /once a year/);
+  assert.equal(element('speaking-answer-zh').lang, 'en');
+  for (const id of ['speaking-deck', 'speaking-topic']) for (const option of element(id).children) assert.doesNotMatch(option.textContent, /\p{Script=Han}/u);
+  element('review-again').click();
+  element('speak-question').click();
+  assert.match(audio[0].src, /97-question\.mp3/);
+  const question = element('speaking-question').textContent;
+  element('ui-language').value = 'zh';
+  element('ui-language').handlers.change();
+  assert.equal(context.document.documentElement.lang, 'zh-CN');
+  assert.equal(element('speaking-question').textContent, question);
+  assert.match(element('speaking-answer-zh').textContent, /中国/);
+  assert.equal(element('speaking-answer-panel').hidden, false);
+  assert.match(element('review-again').textContent, /已加入再学/);
+  assert.equal(audio[0].paused, true);
+  element('ui-language').value = 'en';
+  element('ui-language').handlers.change();
+  assert.equal(stored.get('dutch-speaking-language'), 'en');
+  const reloaded = loadApp(null, '', stored);
+  assert.equal(reloaded.context.document.documentElement.lang, 'en');
+  assert.match(reloaded.element('review-again').textContent, /added to review/);
+});
+
+test('English covers every published card including supplementary scenes and health tables', () => {
+  const { context, element } = loadApp(null, '?lang=en');
+  const practice = context.window.DutchPractice;
+  const inspect = node => {
+    if (node.textContent) assert.doesNotMatch(node.textContent, /\p{Script=Han}/u);
+    for (const child of node.children || []) inspect(child);
+  };
+  for (const card of practice.cards) {
+    practice.showCard(card.audioId);
+    practice.revealAnswer();
+    assert.equal(element('speaking-question').textContent, card.question);
+    assert.equal(element('speaking-answer').textContent, card.answer);
+    for (const id of ['speaking-badge','speaking-source','speaking-source-note','speaking-scene-text','speaking-question-zh','speaking-answer-zh','speaking-image-note','speaking-expansion-groups','health-reference-groups','health-pronoun-note']) inspect(element(id));
+  }
+});
+
+test('an explicit Chinese link overrides a saved English preference without changing progress', () => {
+  const stored = new Map([['dutch-speaking-language','en']]);
+  const { context } = loadApp(null, '?lang=zh&deck=network', stored);
+  assert.equal(context.document.documentElement.lang, 'zh-CN');
+  assert.equal(context.window.DutchPractice.current().audioId, 253);
+  const invalid = loadApp(null, '?lang=invalid');
+  assert.equal(invalid.context.document.documentElement.lang, 'zh-CN');
 });

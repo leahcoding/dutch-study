@@ -82,3 +82,5 @@ button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px soli
 .speaking-image{aspect-ratio:auto;height:auto;max-height:420px;object-fit:contain}
 
 @media(max-width:520px){.ai-picture-gallery{grid-template-columns:1fr}.ai-picture-gallery img{max-height:360px}}
+
+.language-picker{display:flex;justify-content:flex-end;align-items:center;gap:8px;margin-bottom:12px;font-size:13px;color:#756348}.language-picker select{font:inherit;min-height:44px;padding:8px 12px;border:1px solid #d5c7b1;border-radius:10px;background:#fffcf6;color:#514b3d}.language-picker select:focus-visible{outline:2px solid #728762;outline-offset:3px}html[lang=en] .practice-tabs button{white-space:normal;line-height:1.45}html[lang=en] .picker{align-items:flex-start}html[lang=en] .health-table td::before{width:28px}

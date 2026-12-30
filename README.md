@@ -2,9 +2,9 @@
 
 ## 直接打开网页 · Open the websites
 
-**[▶ 打开「荷兰语 A2 口语练习」](https://leahcoding.github.io/dutch-study/speaking/)**
+**[▶ 中文口语练习](https://leahcoding.github.io/dutch-study/speaking/?lang=zh) · [▶ English speaking practice](https://leahcoding.github.io/dutch-study/speaking/?lang=en)**
 
-点击上面的链接即可在浏览器练习，无需下载文件，也无需登录 GitHub。网页提供“口语自选题库”和“练一套 DUO”两种方式。
+点击上面的链接即可在浏览器练习，无需下载文件，也无需登录 GitHub。网页提供“口语自选题库”和“练一套 DUO”两种方式，可在页面顶部切换中文和 English。
 
 Study websites published with GitHub Pages. Open the links directly; no download, GitHub account or ChatGPT account is needed.
 
@@ -20,7 +20,8 @@ The `knm/` folder contains 523 question cards, 105 lesson groups and 455 study n
 
 The [荷兰语 A2 口语练习](speaking/README.md) is included in `speaking/`. It provides 183 active questions across DUO official practice, Ad Appel 2025 videos and a supplementary practice deck, with local question/answer audio, pictures, videos, related expressions and a review list.
 
-- [Open speaking practice](https://leahcoding.github.io/dutch-study/speaking/)
+- [Open speaking practice in English](https://leahcoding.github.io/dutch-study/speaking/?lang=en)
+- [打开中文版](https://leahcoding.github.io/dutch-study/speaking/?lang=zh)
 - [Speaking source and instructions](speaking/README.md)
 
 ## Repository structure

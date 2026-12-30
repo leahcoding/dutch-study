@@ -1,8 +1,12 @@
 # 荷兰语 A2 口语练习
 
-**[▶ 点击这里打开口语练习网页](https://leahcoding.github.io/dutch-study/speaking/)**
+**[▶ 打开中文版](https://leahcoding.github.io/dutch-study/speaking/?lang=zh) · [▶ Open the English version](https://leahcoding.github.io/dutch-study/speaking/?lang=en)**
 
 访客点击上面的链接，就能在手机或电脑浏览器里练习。无需下载文件，也无需登录 GitHub。
+
+页面顶部的语言菜单可切换中文和 English。183 道当前练习题的释义、答案释义、同类表达和健康速查均提供英文，荷兰语原题与音频相同。语言切换保留当前题目和复习标记，菜单选择会记在当前浏览器里。
+
+Use the language menu at the top to switch between Chinese and English. The English version includes the interface, translations of all 183 active questions and example answers, related expressions and the health reference. Dutch questions and audio are the same in both versions. Progress and review marks are kept when switching languages.
 
 ## 怎么练习
 
