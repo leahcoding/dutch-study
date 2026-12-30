@@ -2,6 +2,8 @@
 
 ## 2026-12-30
 
+- Move the KNM website and its source into `knm/`; keep existing root links working with language and question routing preserved.
+
 - Add 来福魔法口语学院 under `speaking/`, including the full webpage, 252 question cards, local audio, images, videos and automated tests.
 - Add a `/speaking/` entry point and local setup instructions.
 
@@ -16,3 +18,4 @@
 - Added instant language switching, paired lesson highlights and covered-answer practice cards.
 - Preserved eight topics, source question order and numbers, page references and source video positions.
 - Added a portable offline HTML build and checks for translation coverage and browser behaviour.
+

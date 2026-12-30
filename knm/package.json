@@ -1,0 +1,14 @@
+{
+  "name": "knm-en-tr",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Dutch KNM study cards with English and Turkish explanations",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "test": "python3 scripts/check.py",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
